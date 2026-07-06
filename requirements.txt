@@ -1,0 +1,13 @@
+# epod dependencies
+
+# Required for project config
+pyyaml>=6.0
+
+# Gemini API (script drafting + TTS narration)
+google-genai>=2.10.0
+
+# Loads GEMINI_API_KEY from .env
+python-dotenv>=1.0.0
+
+# Word-level caption sync (optional but recommended). Skip if you only use segment captions.
+faster-whisper>=1.0.0

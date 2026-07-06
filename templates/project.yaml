@@ -1,0 +1,35 @@
+# epod project config.
+# Every line is optional; defaults are tuned for a slow, warm English-learning episode.
+
+title: Slow English — A Calm Day
+level: beginner            # beginner | intermediate | advanced
+
+# --- Narration (Gemini TTS) ---
+voice: Kore                # warm, calm narrator. Others: Puck, Charon, Aoede, Fenrir, Leda...
+tts_model: gemini-2.5-flash-preview-tts
+script_model: gemini-2.5-flash
+speaking_style: >
+  Read aloud slowly and warmly, like a kind English teacher helping a beginner.
+  Pause gently between ideas. Enunciate every word clearly.
+
+# --- The single beautiful cover image ---
+# Replace assets/cover.png with your own image, or refine this prompt with `epod cover --refine`.
+cover_prompt: >
+  a serene cozy reading nook by a window at golden hour, soft warm light,
+  open book and a steaming cup of tea, painterly digital art, calming, beautiful,
+  warm color palette, 16:9
+
+# --- Render ---
+resolution: 1920x1080
+fps: 30
+default_motion: still      # fully static image — no zoom, no pan, no slide
+max_zoom: 1.12             # unused when motion=still, kept for other presets
+target_seconds_per_image: 6.0
+
+# --- Optional music bed ---
+# music: assets/music.mp3
+# music_gain_db: -24.0
+
+# --- Captions ---
+caption_engine: whisper    # whisper (best sync) | segment (fallback) | none
+whisper_model: base        # tiny | base | small | medium ...

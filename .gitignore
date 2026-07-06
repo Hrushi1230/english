@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Projects
+projects/*/audio/
+projects/*/clips/
+projects/*/build/
+projects/*/out/
+
+# Reference repo (not part of this project)
+catoon_ref/
+
+# OS
+.DS_Store
+Thumbs.db

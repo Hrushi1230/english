@@ -1,0 +1,146 @@
+# 🎨 Cover Image Prompts — Slow English Podcast (Two-Person Layout)
+
+> **Layout concept:** Two people sit on the **left** and **right** sides of the
+> frame. The **middle** stays clean and empty — that's where your captions appear.
+> The image is fully static (no motion, no zoom) and reused for every episode.
+>
+> **How to use:** Copy any prompt below into your image generator
+> (Gemini, Midjourney, DALL·E, Leonardo, Bing Image Creator, etc.).
+> Generate ONE beautiful 16:9 image, save it as `assets/cover.png` inside your
+> project folder.
+
+---
+
+## ✅ Recommended master prompt (copy this one)
+
+```
+A warm podcast scene, 16:9 composition. On the LEFT side, a friendly illustrated
+person wearing headphones, sitting at a simple desk with a microphone, smiling
+gently, painterly digital art style. On the RIGHT side, another friendly
+illustrated person wearing headphones, sitting at a matching desk with a
+microphone, smiling gently. The CENTER of the image is intentionally left clean
+and empty — a soft warm gradient background with no objects, no people, no text,
+perfect for overlaying subtitles. Warm amber and cream color palette, cozy
+golden-hour lighting, calm and inviting mood, soft shadows. No text, no words, no
+letters, no watermark, no logo anywhere. High detail, 16:9 aspect ratio.
+```
+
+---
+
+## 🎙️ Alternative podcast prompts (same layout, different styles)
+
+### 1 — Cozy studio, warm tones
+```
+A cozy podcast studio, 16:9. LEFT: a warm illustrated host with headphones and a
+microphone, soft smile, sitting at a wooden desk. RIGHT: a second illustrated
+guest with headphones and a microphone, leaning in attentively. CENTER: clean
+empty space with a soft warm gradient background, nothing in it. Rich warm browns,
+amber, and cream tones, golden lamp light, painterly digital illustration, calm
+and friendly. No text, no words, no watermark. 16:9, high detail.
+```
+
+### 2 — Minimal flat illustration
+```
+A minimal flat-vector podcast illustration, 16:9. LEFT side: a simple friendly
+character with headphones and a mic, flat colors. RIGHT side: a second simple
+friendly character with headphones and a mic, flat colors. CENTER: completely
+empty, soft solid pastel background, nothing in the middle. Clean, modern, warm
+pastel palette (cream, soft teal, warm peach), gentle and calming. No text, no
+words, no watermark. 16:9, high detail.
+```
+
+### 3 — Silhouette style (most "faceless")
+```
+A calm podcast scene in soft silhouette, 16:9. LEFT: the silhouette of a person
+wearing large headphones, seated at a desk with a microphone, lit from behind by
+warm golden light. RIGHT: the silhouette of a second person wearing headphones,
+seated at a matching desk with a microphone. CENTER: clean empty space, warm
+glowing gradient background, no objects, no text. Moody, warm, cinematic,
+painterly style. No text, no words, no watermark. 16:9, high detail.
+```
+
+### 4 — Nature setting, outdoor podcast
+```
+An outdoor podcast scene, 16:9. LEFT: a friendly illustrated person with
+headphones and a mic, sitting at a small table under a tree. RIGHT: a second
+friendly illustrated person with headphones and a mic, at the same table. CENTER:
+clean empty space with soft green and gold nature background, nothing in the
+middle. Warm afternoon light, peaceful garden, painterly digital art, calm and
+beautiful. No text, no words, no watermark. 16:9, high detail.
+```
+
+### 5 — Coffee shop podcast
+```
+A cozy coffee shop podcast scene, 16:9. LEFT: an illustrated person with
+headphones and a microphone at a small cafe table, a coffee cup nearby. RIGHT: a
+second illustrated person with headphones and a microphone at the same table.
+CENTER: clean empty space, soft warm cafe background blur, nothing in the middle.
+Warm browns, cream, and soft orange tones, gentle bokeh, painterly digital art,
+inviting and calm. No text, no words, no watermark. 16:9, high detail.
+```
+
+### 6 — Abstract calm (no people, symbolic)
+```
+A calm abstract podcast cover, 16:9. LEFT side: a soft illustrated microphone
+with headphones, warm glow. RIGHT side: a second soft illustrated microphone with
+headphones, warm glow. CENTER: completely clean empty space, soft warm gradient,
+nothing in the middle. Minimal, soothing, warm amber and cream palette, painterly
+digital art, meditative. No people, no text, no words, no watermark. 16:9, high
+detail.
+```
+
+---
+
+## 🧭 Tips for the two-person podcast layout
+
+| Tip | Why |
+|---|---|
+| **Keep the CENTER empty** | That's where `epod` burns your captions (middle of screen). |
+| **People on LEFT and RIGHT only** | Creates a natural "frame" around the caption text. |
+| **Always say "no text, no words"** | Image generators add random text otherwise. |
+| **Use 16:9 aspect ratio** | Matches 1920×1080 video output exactly. |
+| **Prefer "painterly" or "illustrated"** | Keeps it warm + faceless (no real faces). |
+| **Pick ONE prompt for all episodes** | Consistent layout = recognizable channel identity. |
+| **Silhouette style = most faceless** | Use prompt #3 if you want zero identifiable faces. |
+
+---
+
+## 📐 How the caption sits in the middle
+
+```
+┌──────────────────────────────────────────┐
+│                                          │
+│   👤                  👤                 │
+│  (left)   ┌──────────────────┐   (right) │
+│           │  caption text     │          │
+│           │  appears here     │          │
+│           └──────────────────┘          │
+│                                          │
+└──────────────────────────────────────────┘
+         1920 × 1080  (16:9)
+```
+
+`epod` burns captions at **Alignment=5** (middle-center) with `MarginV=0`,
+so the text lands exactly in the clean center space between the two people.
+
+---
+
+## 📂 Where the generated image goes
+
+```
+projects/
+  my-episode/
+    assets/
+      cover.png   ←  put your generated image here (reused for every segment)
+    project.yaml
+    script.md
+```
+
+Once `cover.png` is in place:
+
+```bash
+epod assemble my-episode
+```
+
+The same beautiful static two-person image carries the entire episode, with
+captions appearing cleanly in the middle and slow warm narration.
