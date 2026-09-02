@@ -205,12 +205,17 @@ def _burn_cmd(
     size: str = "1920x1080",
     visualizer: bool = False,
     viz_color: str = "0xFFD700",
+    viz_style: str = "wave",
+    viz_position: str = "bottom",
 ) -> list[str]:
     """Build the final mux+burn ffmpeg command (pure).
 
-    When *visualizer* is set, a voice-reactive EQ bar graph (ffmpeg ``showfreqs``,
-    driven by the narration) is colour-keyed and overlaid in the lower-centre gap,
-    sitting just below the centred karaoke caption.
+    When *visualizer* is set:
+      - *viz_position*: 'bottom' places the wave/bars near the bottom margin (Y~925),
+        leaving the middle wide open for centered karaoke captions. 'center' places it
+        in the lower-center gap (Y~670).
+      - *viz_style*: 'wave' generates a smooth continuous voice waveform (showwaves),
+        'bars' generates an EQ frequency spectrum (showfreqs).
     """
     cmd = ["ffmpeg", "-y", "-i", str(silent_video), "-i", str(narration)]
     if music:
@@ -230,24 +235,42 @@ def _burn_cmd(
 
     fc: list[str] = []
     if visualizer:
-        # Tall EQ bars in the centre gap, below the caption. Few bins upscaled with
-        # nearest-neighbour read as discrete bars; black is keyed out; a dark drop
-        # shadow lifts the gold off the warm background so it's clearly visible.
-        bar_w, bar_h, n_bars = int(iw * 0.54), 240, 56
-        bx, by = (iw - bar_w) // 2, int(ih * 0.62)
+        if viz_position == "bottom":
+            bar_w = int(iw * 0.60)
+            bar_h = 110
+            bx = (iw - bar_w) // 2
+            by = ih - bar_h - 45  # 45px padding from bottom margin
+        else:  # center
+            bar_w = int(iw * 0.54)
+            bar_h = 240
+            bx = (iw - bar_w) // 2
+            by = int(ih * 0.62)
+
         fc.append(f"{video_chain}[base]")
-        fc.append(
-            # volume boost -> taller bars; cbrt -> punchier dynamics.
-            f"[1:a]volume=5.0,showfreqs=s={n_bars}x{bar_h}:mode=bar:ascale=cbrt:"
-            f"fscale=log:win_size=2048:colors={viz_color},"
-            f"scale={bar_w}:{bar_h}:flags=neighbor,format=rgba,"
-            f"colorkey=0x000000:0.30:0.10,colorchannelmixer=aa=0.95,"
-            f"split[barsfg][barssh]"
-        )
-        fc.append("[barssh]colorchannelmixer=rr=0:gg=0:bb=0[shadow]")  # black copy
-        fc.append(f"[base][shadow]overlay={bx + 4}:{by + 4}[t1]")
-        fc.append(f"[t1][barsfg]overlay={bx}:{by}:format=auto[vout]")
-        vmap = "[vout]"
+        if viz_style == "wave":
+            # Continuous voice waveform line that pulses in real time with spoken words
+            fc.append(
+                f"[1:a]volume=3.5,showwaves=s={bar_w}x{bar_h}:mode=cline:colors={viz_color}:scale=cbrt,"
+                f"format=rgba,colorkey=0x000000:0.30:0.10,colorchannelmixer=aa=0.95,"
+                f"split[wavefg][wavesh]"
+            )
+            fc.append("[wavesh]colorchannelmixer=rr=0:gg=0:bb=0[shadow]")
+            fc.append(f"[base][shadow]overlay={bx + 3}:{by + 3}[t1]")
+            fc.append(f"[t1][wavefg]overlay={bx}:{by}:format=auto[vout]")
+            vmap = "[vout]"
+        else:  # bars
+            n_bars = 48 if viz_position == "bottom" else 56
+            fc.append(
+                f"[1:a]volume=5.0,showfreqs=s={n_bars}x{bar_h}:mode=bar:ascale=cbrt:"
+                f"fscale=log:win_size=2048:colors={viz_color},"
+                f"scale={bar_w}:{bar_h}:flags=neighbor,format=rgba,"
+                f"colorkey=0x000000:0.30:0.10,colorchannelmixer=aa=0.95,"
+                f"split[barsfg][barssh]"
+            )
+            fc.append("[barssh]colorchannelmixer=rr=0:gg=0:bb=0[shadow]")  # black copy
+            fc.append(f"[base][shadow]overlay={bx + 3}:{by + 3}[t1]")
+            fc.append(f"[t1][barsfg]overlay={bx}:{by}:format=auto[vout]")
+            vmap = "[vout]"
     else:
         fc.append(f"{video_chain}[vout]")
         vmap = "[vout]"
@@ -311,6 +334,8 @@ def assemble(paths: ProjectPaths, cfg: ProjectConfig, *, force: bool = False) ->
         size=cfg.size,
         visualizer=cfg.visualizer,
         viz_color=cfg.viz_color,
+        viz_style=getattr(cfg, "viz_style", "wave"),
+        viz_position=getattr(cfg, "viz_position", "bottom"),
     )
     ffmpeg.run(cmd)
 

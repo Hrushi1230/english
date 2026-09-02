@@ -31,5 +31,11 @@ target_seconds_per_image: 6.0
 # music_gain_db: -24.0
 
 # --- Captions ---
-caption_engine: whisper    # whisper (best sync) | segment (fallback) | none
+caption_engine: karaoke    # karaoke (gold word-by-word) | whisper (phrase-level) | segment (fallback) | none
 whisper_model: base        # tiny | base | small | medium ...
+
+# --- Audio Visualizer ---
+visualizer: true           # audio-reactive wave reacting to speech
+viz_color: "0xFFD700"      # warm gold
+viz_style: wave            # wave (pulsating voice waveform) | bars (EQ bars)
+viz_position: bottom       # bottom of frame (leaving middle open for captions)

@@ -26,5 +26,7 @@ target_seconds_per_image: 6.0
 # --- Captions ---
 caption_engine: karaoke   # word-by-word warm-gold highlighting, centred
 whisper_model: base
-visualizer: true          # warm-gold EQ bars reacting to the voice, lower-centre
-viz_color: "0xFFD700"
+visualizer: true          # audio-reactive wave reacting to voice
+viz_color: "0xFFD700"     # warm gold
+viz_style: wave           # wave (pulsating voice waveform) | bars (EQ bars)
+viz_position: bottom      # bottom of frame (leaving middle open for captions)

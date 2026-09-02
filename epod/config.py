@@ -62,6 +62,8 @@ class ProjectConfig:
     # Voice visualizer — warm-gold EQ bars that react to the narration, lower-centre.
     visualizer: bool = False
     viz_color: str = "0xFFD700"  # gold, to match the karaoke captions
+    viz_style: str = "wave"  # wave (pulsating voice wave line) | bars (EQ frequency bars)
+    viz_position: str = "bottom"  # bottom (bottom of screen) | center (lower-center gap)
     # Extra fields ignored but tolerated
     extra: dict = field(default_factory=dict)
 
@@ -96,7 +98,7 @@ def load_config(path: Path | str) -> ProjectConfig:
         "title", "voice", "tts_model", "script_model", "speaking_style", "level",
         "cover_prompt", "resolution", "fps", "default_motion", "max_zoom",
         "target_seconds_per_image", "music", "music_gain_db", "caption_engine",
-        "whisper_model", "visualizer", "viz_color",
+        "whisper_model", "visualizer", "viz_color", "viz_style", "viz_position",
     }
     extra = {k: v for k, v in raw.items() if k not in known}
     kwargs = {k: v for k, v in raw.items() if k in known}
@@ -111,6 +113,14 @@ def load_config(path: Path | str) -> ProjectConfig:
     if cfg.level not in {"beginner", "intermediate", "advanced"}:
         raise ConfigError(
             f"level {cfg.level!r} invalid; expected beginner|intermediate|advanced"
+        )
+    if cfg.viz_style not in {"wave", "bars"}:
+        raise ConfigError(
+            f"viz_style {cfg.viz_style!r} invalid; expected wave|bars"
+        )
+    if cfg.viz_position not in {"bottom", "center"}:
+        raise ConfigError(
+            f"viz_position {cfg.viz_position!r} invalid; expected bottom|center"
         )
     try:
         width_s, height_s = cfg.resolution.split("x")
