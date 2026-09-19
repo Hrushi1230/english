@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E9C69A"/>
+    <stop offset=".42" stop-color="#C99A6B"/>
+    <stop offset="1" stop-color="#7E5438"/>
+  </linearGradient>
+</defs>
+<path d="M816 728
+C731 867 542 927 374 856
+C204 785 114 596 170 423
+C226 249 406 137 584 172
+C751 205 868 353 855 522
+C849 600 842 660 816 728"
+fill="none" stroke="url(#g)" stroke-width="46" stroke-linecap="round"/>
+<path d="M792 700
+C708 818 550 862 414 817
+C267 769 183 620 213 472
+C244 320 385 217 536 217"
+fill="none" stroke="#DAB98B" stroke-width="10" opacity=".58" stroke-linecap="round"/>
+<path d="M205 637C165 567 160 489 182 414" fill="none" stroke="#A87350" stroke-width="8" opacity=".45" stroke-linecap="round"/>
+</svg>

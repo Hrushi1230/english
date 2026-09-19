@@ -1,0 +1,34 @@
+title: "How to Talk to Someone You Don't Know"
+level: beginner
+
+# --- Audio & Speech Configuration ---
+tts_provider: elevenlabs
+speech_speed: 0.82
+dialogue_voices:
+  aanya: "EXAVITQu4vr4xnSDxMaL"  # Sarah (Warm, calm, clear female voice)
+  arjun: "nPczCjzI2devNBz1zQrb"  # Brian (Deep, friendly, comforting male voice)
+
+# --- Visual Layout on bgimage.png ---
+default_motion: still
+resolution: 1920x1080
+fps: 30
+
+# --- Captions Specification ---
+caption_engine: remotion
+font_family: "Instrument Sans Bold"
+font_size: 60
+text_color: "#FFF7ED"
+text_stroke: "5px #4A302A"
+pill_color: "#E9798D"
+active_text_color: "#FFFFFF"
+max_lines: 2
+max_words_per_line: 5
+
+# --- Bottom Audio Waveform ---
+visualizer: true
+viz_color: "0xE9798D"             # Matching pink pill
+viz_style: wave
+viz_position: bottom
+viz_width_ratio: 0.46
+viz_height: 80
+viz_offset_bottom: 36

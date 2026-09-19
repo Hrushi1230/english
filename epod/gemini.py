@@ -153,6 +153,49 @@ def synthesize_segment(
     return pcm_to_wav(pcm, out_wav)
 
 
+def synthesize_dialogue_blocks(
+    blocks: list,
+    audio_dir: Path | str,
+    *,
+    voice_female: str = "Kore",
+    voice_male: str = "Puck",
+    force: bool = False,
+    api_key: str | None = None,
+) -> list[Path]:
+    """Synthesize dialogue turns with natural Indian English accents for Aanya and Arjun."""
+    audio_dir = Path(audio_dir)
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    out_files: list[Path] = []
+
+    style_female = (
+        "Speak in a warm, calm, intelligent, friendly Indian English accent at 0.85x speed, "
+        "natural conversational tone, young Indian woman."
+    )
+    style_male = (
+        "Speak in a friendly, casual, slightly funny, natural Indian English accent at 0.85x speed, "
+        "young Indian college student, conversational tone."
+    )
+
+    for block in blocks:
+        out_file = audio_dir / block.file_name
+        out_wav = out_file.with_suffix(".wav")
+        if not force and (out_file.exists() or out_wav.exists()):
+            target = out_file if out_file.exists() else out_wav
+            print(f"  [Cached] Block {block.id} ({block.speaker}): {target.name}")
+            out_files.append(target)
+            continue
+
+        is_female = "aanya" in block.speaker.lower() or "female" in block.speaker.lower()
+        voice = voice_female if is_female else voice_male
+        style = style_female if is_female else style_male
+
+        print(f"  [Gemini TTS] Synthesizing Block {block.id} ({block.speaker}, voice={voice})...")
+        synthesize_segment(block.text, out_wav, voice=voice, style=style, api_key=api_key)
+        out_files.append(out_wav)
+
+    return out_files
+
+
 def generate_text(prompt: str, *, model: str, api_key: str | None = None) -> str:
     """Call a Gemini text model and return the response text. **Network request.**"""
     from google.genai import types

@@ -13,6 +13,19 @@ projects/*/audio/
 projects/*/clips/
 projects/*/build/
 projects/*/out/
+project/*/audio/
+project/*/clips/
+project/*/build/
+project/*/out/
+
+# Remotion intro build, cache and output
+node_modules/
+intro/node_modules/
+intro/build/
+intro/out/
+intro/.remotion/
+intro/preview_*.png
+intro/public/narration_*.wav
 
 # Reference repo (not part of this project)
 catoon_ref/

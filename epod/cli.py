@@ -228,6 +228,31 @@ def cmd_assemble(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_voices(args: argparse.Namespace) -> int:
+    import os
+    from . import elevenlabs
+    api_key = os.environ.get("ELEVENLABS_API_KEY", "")
+    if not api_key:
+        _err("ELEVENLABS_API_KEY not found in environment or .env")
+        return 1
+    try:
+        voices = elevenlabs.list_account_voices(api_key)
+        print(f"\nElevenLabs Voices ({len(voices)} available in your account):")
+        print(f"{'Voice ID':<22} | {'Name':<35} | {'Category':<12} | {'Gender':<8}")
+        print("-" * 85)
+        for v in voices:
+            vid = v.get("voice_id", "")
+            name = v.get("name", "")[:35]
+            cat = v.get("category", "")[:12]
+            labels = v.get("labels", {}) or {}
+            gender = labels.get("gender", "")
+            print(f"{vid:<22} | {name:<35} | {cat:<12} | {gender:<8}")
+        return 0
+    except Exception as exc:
+        _err(str(exc))
+        return 1
+
+
 # --------------------------------------------------------------------------- #
 # demo (no network)
 # --------------------------------------------------------------------------- #
@@ -327,6 +352,15 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument("--base")
     ap.set_defaults(func=cmd_assemble)
 
+    prod = sub.add_parser("produce", help="full pipeline 1-shot production (alias for assemble)")
+    prod.add_argument("slug")
+    prod.add_argument("--force", action="store_true", help="clear out/ before producing")
+    prod.add_argument("--base")
+    prod.set_defaults(func=cmd_assemble)
+
+    vp = sub.add_parser("voices", help="list available ElevenLabs voices in your account")
+    vp.set_defaults(func=cmd_voices)
+
     demo = sub.add_parser("demo", help="build a no-network test project")
     demo.add_argument("--slug", default="demo")
     demo.set_defaults(func=cmd_demo)
@@ -335,6 +369,12 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    try:
+        from dotenv import load_dotenv
+        load_dotenv(override=True)
+    except ImportError:
+        pass
+
     parser = build_parser()
     args = parser.parse_args(argv)
     try:

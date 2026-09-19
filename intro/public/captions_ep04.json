@@ -1,0 +1,8273 @@
+[
+  {
+    "id": "chunk-001",
+    "start": 0.0,
+    "end": 2.46,
+    "lines": [
+      [
+        {
+          "text": "Hello,",
+          "start": 0.0,
+          "end": 0.46,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "and",
+          "start": 0.84,
+          "end": 0.94,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "welcome",
+          "start": 0.94,
+          "end": 1.26,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "back",
+          "start": 1.26,
+          "end": 1.54,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "to",
+          "start": 1.54,
+          "end": 1.8,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "English",
+          "start": 1.8,
+          "end": 2.08,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "space.",
+          "start": 2.08,
+          "end": 2.46,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-002",
+    "start": 3.02,
+    "end": 3.76,
+    "lines": [
+      [
+        {
+          "text": "I'm",
+          "start": 3.02,
+          "end": 3.26,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "Anya.",
+          "start": 3.26,
+          "end": 3.76,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-003",
+    "start": 4.04,
+    "end": 5.28,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 4.04,
+          "end": 4.7,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I'm",
+          "start": 4.7,
+          "end": 4.98,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "Arjun.",
+          "start": 4.98,
+          "end": 5.28,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-004",
+    "start": 6.34,
+    "end": 8.14,
+    "lines": [
+      [
+        {
+          "text": "Here,",
+          "start": 6.34,
+          "end": 6.58,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "we",
+          "start": 7.04,
+          "end": 7.32,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "speak",
+          "start": 7.32,
+          "end": 7.62,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "slowly.",
+          "start": 7.62,
+          "end": 8.14,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-005",
+    "start": 8.9,
+    "end": 12.14,
+    "lines": [
+      [
+        {
+          "text": "Use",
+          "start": 8.9,
+          "end": 9.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "simple",
+          "start": 9.1,
+          "end": 9.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "English",
+          "start": 9.56,
+          "end": 10.0,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "and",
+          "start": 10.0,
+          "end": 10.78,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "have",
+          "start": 10.78,
+          "end": 11.0,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "real",
+          "start": 11.0,
+          "end": 11.34,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "conversations.",
+          "start": 11.34,
+          "end": 12.14,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-006",
+    "start": 12.76,
+    "end": 17.16,
+    "lines": [
+      [
+        {
+          "text": "So",
+          "start": 12.76,
+          "end": 13.44,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "you",
+          "start": 13.44,
+          "end": 13.6,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "can",
+          "start": 13.6,
+          "end": 13.76,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "listen,",
+          "start": 13.76,
+          "end": 14.18,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "understand,",
+          "start": 14.84,
+          "end": 15.48,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "and",
+          "start": 16.16,
+          "end": 16.4,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "slowly",
+          "start": 16.4,
+          "end": 16.86,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "feel",
+          "start": 16.86,
+          "end": 17.16,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-007",
+    "start": 17.16,
+    "end": 18.9,
+    "lines": [
+      [
+        {
+          "text": "more",
+          "start": 17.16,
+          "end": 17.4,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "comfortable",
+          "start": 17.4,
+          "end": 17.96,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "speaking",
+          "start": 17.96,
+          "end": 18.42,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "English.",
+          "start": 18.42,
+          "end": 18.9,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-008",
+    "start": 19.76,
+    "end": 22.9,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 19.76,
+          "end": 20.08,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "you're",
+          "start": 20.08,
+          "end": 20.32,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "learning",
+          "start": 20.32,
+          "end": 20.58,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "English,",
+          "start": 20.58,
+          "end": 21.16,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "especially",
+          "start": 21.52,
+          "end": 22.0,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "as",
+          "start": 22.0,
+          "end": 22.4,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "a",
+          "start": 22.4,
+          "end": 22.48,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "student",
+          "start": 22.48,
+          "end": 22.9,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-009",
+    "start": 22.9,
+    "end": 25.4,
+    "lines": [
+      [
+        {
+          "text": "in",
+          "start": 22.9,
+          "end": 23.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "India,",
+          "start": 23.18,
+          "end": 23.58,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "you're",
+          "start": 24.3,
+          "end": 24.52,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 24.52,
+          "end": 24.62,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 24.62,
+          "end": 24.74,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "right",
+          "start": 24.74,
+          "end": 24.92,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "place.",
+          "start": 24.92,
+          "end": 25.4,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-010",
+    "start": 25.4,
+    "end": 27.3,
+    "lines": [
+      [
+        {
+          "text": "Okay,",
+          "start": 25.4,
+          "end": 26.6,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "Anya.",
+          "start": 26.88,
+          "end": 27.3,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-011",
+    "start": 27.66,
+    "end": 29.14,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 27.66,
+          "end": 27.96,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "are",
+          "start": 27.96,
+          "end": 28.04,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "we",
+          "start": 28.04,
+          "end": 28.14,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "talking",
+          "start": 28.14,
+          "end": 28.46,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "about",
+          "start": 28.46,
+          "end": 28.78,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "today?",
+          "start": 28.78,
+          "end": 29.14,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-012",
+    "start": 30.12,
+    "end": 33.4,
+    "lines": [
+      [
+        {
+          "text": "Today,",
+          "start": 30.12,
+          "end": 30.38,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "we're",
+          "start": 31.12,
+          "end": 31.46,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "talking",
+          "start": 31.46,
+          "end": 31.76,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "about",
+          "start": 31.76,
+          "end": 32.06,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "something",
+          "start": 32.06,
+          "end": 32.5,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "very",
+          "start": 32.5,
+          "end": 32.88,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "simple.",
+          "start": 32.88,
+          "end": 33.4,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-013",
+    "start": 34.04,
+    "end": 34.96,
+    "lines": [
+      [
+        {
+          "text": "Your",
+          "start": 34.04,
+          "end": 34.16,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "daily",
+          "start": 34.16,
+          "end": 34.46,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "routine.",
+          "start": 34.46,
+          "end": 34.96,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-014",
+    "start": 35.62,
+    "end": 36.36,
+    "lines": [
+      [
+        {
+          "text": "Oh,",
+          "start": 35.62,
+          "end": 36.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "no.",
+          "start": 36.24,
+          "end": 36.36,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-015",
+    "start": 36.98,
+    "end": 37.66,
+    "lines": [
+      [
+        {
+          "text": "Not...",
+          "start": 36.98,
+          "end": 37.66,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-016",
+    "start": 37.66,
+    "end": 39.14,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 37.66,
+          "end": 38.26,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "wake",
+          "start": 38.26,
+          "end": 38.48,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "up",
+          "start": 38.48,
+          "end": 38.68,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "at",
+          "start": 38.68,
+          "end": 38.8,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "6.",
+          "start": 38.8,
+          "end": 39.14,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-017",
+    "start": 39.84,
+    "end": 40.8,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 39.84,
+          "end": 40.04,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "brush",
+          "start": 40.04,
+          "end": 40.28,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "my",
+          "start": 40.28,
+          "end": 40.52,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "teeth.",
+          "start": 40.52,
+          "end": 40.8,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-018",
+    "start": 41.4,
+    "end": 42.42,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 41.4,
+          "end": 41.6,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "take",
+          "start": 41.6,
+          "end": 41.8,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "a",
+          "start": 41.8,
+          "end": 41.98,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "bath.",
+          "start": 41.98,
+          "end": 42.42,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-019",
+    "start": 43.18,
+    "end": 43.84,
+    "lines": [
+      [
+        {
+          "text": "Exactly.",
+          "start": 43.18,
+          "end": 43.84,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-020",
+    "start": 44.32,
+    "end": 46.02,
+    "lines": [
+      [
+        {
+          "text": "That",
+          "start": 44.32,
+          "end": 44.48,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "is",
+          "start": 44.48,
+          "end": 44.62,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 44.62,
+          "end": 44.78,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "school",
+          "start": 44.78,
+          "end": 45.04,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "textbook",
+          "start": 45.04,
+          "end": 45.44,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "version.",
+          "start": 45.44,
+          "end": 46.02,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-021",
+    "start": 46.94,
+    "end": 49.68,
+    "lines": [
+      [
+        {
+          "text": "Good,",
+          "start": 46.94,
+          "end": 47.16,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "because",
+          "start": 47.5,
+          "end": 47.88,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "my",
+          "start": 47.88,
+          "end": 48.2,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "real",
+          "start": 48.2,
+          "end": 48.6,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "morning",
+          "start": 48.6,
+          "end": 48.98,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "is",
+          "start": 48.98,
+          "end": 49.26,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "not",
+          "start": 49.26,
+          "end": 49.48,
+          "lineIndex": 1,
+          "wordIndex": 5
+        },
+        {
+          "text": "that",
+          "start": 49.48,
+          "end": 49.68,
+          "lineIndex": 1,
+          "wordIndex": 6
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-022",
+    "start": 49.68,
+    "end": 50.24,
+    "lines": [
+      [
+        {
+          "text": "organized.",
+          "start": 49.68,
+          "end": 50.24,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-023",
+    "start": 51.12,
+    "end": 52.08,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 51.12,
+          "end": 51.4,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "can",
+          "start": 51.4,
+          "end": 51.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "imagine.",
+          "start": 51.56,
+          "end": 52.08,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-024",
+    "start": 52.08,
+    "end": 53.64,
+    "lines": [
+      [
+        {
+          "text": "Excuse",
+          "start": 52.08,
+          "end": 53.24,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "me?",
+          "start": 53.24,
+          "end": 53.64,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-025",
+    "start": 54.48,
+    "end": 56.84,
+    "lines": [
+      [
+        {
+          "text": "Let's",
+          "start": 54.48,
+          "end": 54.96,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "make",
+          "start": 54.96,
+          "end": 55.12,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "your",
+          "start": 55.12,
+          "end": 55.36,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "routine",
+          "start": 55.36,
+          "end": 55.78,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "sound",
+          "start": 55.78,
+          "end": 56.22,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "natural.",
+          "start": 56.22,
+          "end": 56.84,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-026",
+    "start": 57.7,
+    "end": 60.02,
+    "lines": [
+      [
+        {
+          "text": "Okay,",
+          "start": 57.7,
+          "end": 58.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "tell",
+          "start": 58.52,
+          "end": 58.86,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "me",
+          "start": 58.86,
+          "end": 59.08,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "you're",
+          "start": 59.08,
+          "end": 59.28,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "morning",
+          "start": 59.28,
+          "end": 59.52,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "routine.",
+          "start": 59.52,
+          "end": 60.02,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-027",
+    "start": 61.02,
+    "end": 61.36,
+    "lines": [
+      [
+        {
+          "text": "All",
+          "start": 61.02,
+          "end": 61.14,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "right.",
+          "start": 61.14,
+          "end": 61.36,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-028",
+    "start": 61.64,
+    "end": 62.58,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 61.64,
+          "end": 61.72,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "wake",
+          "start": 61.72,
+          "end": 61.92,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "up",
+          "start": 61.92,
+          "end": 62.1,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "at",
+          "start": 62.1,
+          "end": 62.2,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "7.",
+          "start": 62.2,
+          "end": 62.58,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-029",
+    "start": 63.28,
+    "end": 64.68,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 63.28,
+          "end": 63.52,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 63.52,
+          "end": 63.64,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "brush",
+          "start": 63.64,
+          "end": 63.88,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "my",
+          "start": 63.88,
+          "end": 64.16,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "teeth.",
+          "start": 64.16,
+          "end": 64.68,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-030",
+    "start": 65.24,
+    "end": 66.1,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 65.24,
+          "end": 65.36,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 65.36,
+          "end": 65.5,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "take",
+          "start": 65.5,
+          "end": 65.68,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "a",
+          "start": 65.68,
+          "end": 65.82,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "bath.",
+          "start": 65.82,
+          "end": 66.1,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-031",
+    "start": 66.8,
+    "end": 67.8,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 66.8,
+          "end": 67.02,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 67.02,
+          "end": 67.16,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "eat",
+          "start": 67.16,
+          "end": 67.38,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "breakfast.",
+          "start": 67.38,
+          "end": 67.8,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-032",
+    "start": 68.44,
+    "end": 69.34,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 68.44,
+          "end": 68.54,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 68.54,
+          "end": 68.68,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "go",
+          "start": 68.68,
+          "end": 68.84,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "to",
+          "start": 68.84,
+          "end": 68.92,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "college.",
+          "start": 68.92,
+          "end": 69.34,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-033",
+    "start": 70.26,
+    "end": 70.98,
+    "lines": [
+      [
+        {
+          "text": "Very",
+          "start": 70.26,
+          "end": 70.58,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "clear.",
+          "start": 70.58,
+          "end": 70.98,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-034",
+    "start": 71.72,
+    "end": 72.34,
+    "lines": [
+      [
+        {
+          "text": "Thank",
+          "start": 71.72,
+          "end": 72.06,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "you.",
+          "start": 72.06,
+          "end": 72.34,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-035",
+    "start": 73.1,
+    "end": 74.72,
+    "lines": [
+      [
+        {
+          "text": "But",
+          "start": 73.1,
+          "end": 73.52,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "a",
+          "start": 73.52,
+          "end": 73.92,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "little",
+          "start": 73.92,
+          "end": 74.18,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "robotic.",
+          "start": 74.18,
+          "end": 74.72,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-036",
+    "start": 75.34,
+    "end": 76.2,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 75.34,
+          "end": 75.72,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "knew",
+          "start": 75.72,
+          "end": 75.94,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "it.",
+          "start": 75.94,
+          "end": 76.2,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-037",
+    "start": 76.2,
+    "end": 80.92,
+    "lines": [
+      [
+        {
+          "text": "In",
+          "start": 76.2,
+          "end": 77.2,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "real",
+          "start": 77.2,
+          "end": 77.5,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "conversation,",
+          "start": 77.5,
+          "end": 78.34,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "we",
+          "start": 78.72,
+          "end": 79.1,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually",
+          "start": 79.1,
+          "end": 79.52,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "connect",
+          "start": 79.52,
+          "end": 79.98,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "ideas",
+          "start": 79.98,
+          "end": 80.6,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "more",
+          "start": 80.6,
+          "end": 80.92,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-038",
+    "start": 80.92,
+    "end": 81.52,
+    "lines": [
+      [
+        {
+          "text": "naturally.",
+          "start": 80.92,
+          "end": 81.52,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-039",
+    "start": 82.2,
+    "end": 86.44,
+    "lines": [
+      [
+        {
+          "text": "We",
+          "start": 82.2,
+          "end": 82.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "say",
+          "start": 82.28,
+          "end": 82.48,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "things",
+          "start": 82.48,
+          "end": 82.82,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "like,",
+          "start": 82.82,
+          "end": 83.1,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 83.58,
+          "end": 84.04,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually,",
+          "start": 84.04,
+          "end": 84.64,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "most",
+          "start": 85.52,
+          "end": 85.86,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "days,",
+          "start": 85.86,
+          "end": 86.44,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-040",
+    "start": 87.18,
+    "end": 92.08,
+    "lines": [
+      [
+        {
+          "text": "after",
+          "start": 87.18,
+          "end": 87.68,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "that,",
+          "start": 87.68,
+          "end": 88.06,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "then",
+          "start": 88.58,
+          "end": 88.98,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "I,",
+          "start": 88.98,
+          "end": 89.28,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "around",
+          "start": 90.02,
+          "end": 90.34,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "8,",
+          "start": 90.34,
+          "end": 90.86,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "if",
+          "start": 91.56,
+          "end": 91.94,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "I",
+          "start": 91.94,
+          "end": 92.08,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-041",
+    "start": 92.08,
+    "end": 92.74,
+    "lines": [
+      [
+        {
+          "text": "have",
+          "start": 92.08,
+          "end": 92.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "time.",
+          "start": 92.28,
+          "end": 92.74,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-042",
+    "start": 93.36,
+    "end": 96.56,
+    "lines": [
+      [
+        {
+          "text": "So",
+          "start": 93.36,
+          "end": 93.88,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 93.88,
+          "end": 94.04,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "don't",
+          "start": 94.04,
+          "end": 94.26,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "need",
+          "start": 94.26,
+          "end": 94.48,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "to",
+          "start": 94.48,
+          "end": 94.66,
+          "lineIndex": 0,
+          "wordIndex": 4
+        },
+        {
+          "text": "say,",
+          "start": 94.66,
+          "end": 95.08,
+          "lineIndex": 0,
+          "wordIndex": 5
+        }
+      ],
+      [
+        {
+          "text": "then",
+          "start": 95.4,
+          "end": 95.94,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "after",
+          "start": 95.94,
+          "end": 96.56,
+          "lineIndex": 1,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-043",
+    "start": 96.56,
+    "end": 97.52,
+    "lines": [
+      [
+        {
+          "text": "every",
+          "start": 96.56,
+          "end": 97.04,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "sentence.",
+          "start": 97.04,
+          "end": 97.52,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-044",
+    "start": 98.5,
+    "end": 100.08,
+    "lines": [
+      [
+        {
+          "text": "Please",
+          "start": 98.5,
+          "end": 98.86,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "don't.",
+          "start": 98.86,
+          "end": 100.08,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-045",
+    "start": 100.08,
+    "end": 100.58,
+    "lines": [
+      [
+        {
+          "text": "Fair.",
+          "start": 100.08,
+          "end": 100.58,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-046",
+    "start": 101.52,
+    "end": 104.66,
+    "lines": [
+      [
+        {
+          "text": "Try",
+          "start": 101.52,
+          "end": 101.88,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "again,",
+          "start": 101.88,
+          "end": 102.32,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "but",
+          "start": 102.56,
+          "end": 102.78,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "this",
+          "start": 102.78,
+          "end": 103.06,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "time,",
+          "start": 103.06,
+          "end": 103.36,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "use",
+          "start": 103.52,
+          "end": 103.72,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "natural",
+          "start": 103.72,
+          "end": 104.14,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "chunks.",
+          "start": 104.14,
+          "end": 104.66,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-047",
+    "start": 104.66,
+    "end": 107.54,
+    "lines": [
+      [
+        {
+          "text": "Okay,",
+          "start": 104.66,
+          "end": 105.94,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "let",
+          "start": 106.26,
+          "end": 106.98,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "me",
+          "start": 106.98,
+          "end": 107.14,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "think.",
+          "start": 107.14,
+          "end": 107.54,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-048",
+    "start": 108.28,
+    "end": 109.88,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 108.28,
+          "end": 108.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually",
+          "start": 108.28,
+          "end": 108.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "wake",
+          "start": 108.56,
+          "end": 108.86,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "up",
+          "start": 108.86,
+          "end": 109.08,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "around",
+          "start": 109.08,
+          "end": 109.34,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "7.",
+          "start": 109.34,
+          "end": 109.88,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-049",
+    "start": 110.5,
+    "end": 111.4,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 110.5,
+          "end": 110.68,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 110.68,
+          "end": 110.82,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "get",
+          "start": 110.82,
+          "end": 110.98,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "ready.",
+          "start": 110.98,
+          "end": 111.4,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-050",
+    "start": 112.26,
+    "end": 116.02,
+    "lines": [
+      [
+        {
+          "text": "After",
+          "start": 112.26,
+          "end": 112.58,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "that,",
+          "start": 112.58,
+          "end": 112.94,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 113.16,
+          "end": 113.86,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "have",
+          "start": 113.86,
+          "end": 114.04,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "breakfast",
+          "start": 114.04,
+          "end": 114.48,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "and",
+          "start": 114.48,
+          "end": 115.4,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "around",
+          "start": 115.4,
+          "end": 115.66,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "8.",
+          "start": 115.66,
+          "end": 116.02,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-051",
+    "start": 116.66,
+    "end": 117.68,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 116.66,
+          "end": 116.82,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "leave",
+          "start": 116.82,
+          "end": 117.0,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "for",
+          "start": 117.0,
+          "end": 117.2,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "college.",
+          "start": 117.2,
+          "end": 117.68,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-052",
+    "start": 118.68,
+    "end": 119.34,
+    "lines": [
+      [
+        {
+          "text": "Much",
+          "start": 118.68,
+          "end": 118.92,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "better.",
+          "start": 118.92,
+          "end": 119.34,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-053",
+    "start": 120.02,
+    "end": 121.12,
+    "lines": [
+      [
+        {
+          "text": "That",
+          "start": 120.02,
+          "end": 120.42,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "was",
+          "start": 120.42,
+          "end": 120.64,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "easy.",
+          "start": 120.64,
+          "end": 121.12,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-054",
+    "start": 122.14,
+    "end": 122.48,
+    "lines": [
+      [
+        {
+          "text": "Exactly.",
+          "start": 122.14,
+          "end": 122.48,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-055",
+    "start": 123.08,
+    "end": 125.24,
+    "lines": [
+      [
+        {
+          "text": "Simple",
+          "start": 123.08,
+          "end": 123.44,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "English",
+          "start": 123.44,
+          "end": 123.88,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "can",
+          "start": 123.88,
+          "end": 124.14,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "still",
+          "start": 124.14,
+          "end": 124.44,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "sound",
+          "start": 124.44,
+          "end": 124.72,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "natural.",
+          "start": 124.72,
+          "end": 125.24,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-056",
+    "start": 126.24,
+    "end": 128.16,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 126.24,
+          "end": 126.32,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 126.32,
+          "end": 126.54,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "didn't",
+          "start": 126.54,
+          "end": 127.04,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "need",
+          "start": 127.04,
+          "end": 127.24,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "any",
+          "start": 127.24,
+          "end": 127.5,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "big",
+          "start": 127.5,
+          "end": 127.7,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "words.",
+          "start": 127.7,
+          "end": 128.16,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-057",
+    "start": 129.08,
+    "end": 130.66,
+    "lines": [
+      [
+        {
+          "text": "You",
+          "start": 129.08,
+          "end": 129.38,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually",
+          "start": 129.38,
+          "end": 129.96,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "don't.",
+          "start": 129.96,
+          "end": 130.66,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-058",
+    "start": 130.66,
+    "end": 133.42,
+    "lines": [
+      [
+        {
+          "text": "Now",
+          "start": 130.66,
+          "end": 131.58,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "let's",
+          "start": 131.58,
+          "end": 131.92,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "make",
+          "start": 131.92,
+          "end": 132.06,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "it",
+          "start": 132.06,
+          "end": 132.22,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "even",
+          "start": 132.22,
+          "end": 132.46,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "more",
+          "start": 132.46,
+          "end": 132.78,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "real.",
+          "start": 132.78,
+          "end": 133.42,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-059",
+    "start": 134.02,
+    "end": 136.46,
+    "lines": [
+      [
+        {
+          "text": "Your",
+          "start": 134.02,
+          "end": 134.12,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "routine",
+          "start": 134.12,
+          "end": 134.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "is",
+          "start": 134.56,
+          "end": 134.84,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "not",
+          "start": 134.84,
+          "end": 135.02,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "exactly",
+          "start": 135.02,
+          "end": 135.6,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "the",
+          "start": 135.6,
+          "end": 135.76,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "same",
+          "start": 135.76,
+          "end": 136.08,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "every",
+          "start": 136.08,
+          "end": 136.46,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-060",
+    "start": 136.46,
+    "end": 137.86,
+    "lines": [
+      [
+        {
+          "text": "day,",
+          "start": 136.46,
+          "end": 136.82,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "right?",
+          "start": 137.38,
+          "end": 137.86,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-061",
+    "start": 138.78,
+    "end": 139.92,
+    "lines": [
+      [
+        {
+          "text": "Definitely",
+          "start": 138.78,
+          "end": 139.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "not.",
+          "start": 139.28,
+          "end": 139.92,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-062",
+    "start": 140.7,
+    "end": 146.68,
+    "lines": [
+      [
+        {
+          "text": "So,",
+          "start": 140.7,
+          "end": 141.02,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "use",
+          "start": 141.26,
+          "end": 141.58,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "words",
+          "start": 141.58,
+          "end": 141.84,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "like,",
+          "start": 141.84,
+          "end": 142.26,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "usually,",
+          "start": 142.62,
+          "end": 143.38,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "most",
+          "start": 143.88,
+          "end": 144.62,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "days,",
+          "start": 144.62,
+          "end": 145.06,
+          "lineIndex": 1,
+          "wordIndex": 5
+        },
+        {
+          "text": "sometimes,",
+          "start": 145.4,
+          "end": 146.68,
+          "lineIndex": 1,
+          "wordIndex": 6
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-063",
+    "start": 147.3,
+    "end": 148.14,
+    "lines": [
+      [
+        {
+          "text": "on",
+          "start": 147.3,
+          "end": 147.76,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "weekends.",
+          "start": 147.76,
+          "end": 148.14,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-064",
+    "start": 149.24,
+    "end": 152.22,
+    "lines": [
+      [
+        {
+          "text": "Okay,",
+          "start": 149.24,
+          "end": 149.6,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "most",
+          "start": 149.86,
+          "end": 150.06,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "days,",
+          "start": 150.06,
+          "end": 150.52,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "I",
+          "start": 151.08,
+          "end": 151.22,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "wake",
+          "start": 151.22,
+          "end": 151.42,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "up",
+          "start": 151.42,
+          "end": 151.56,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "around",
+          "start": 151.56,
+          "end": 151.76,
+          "lineIndex": 1,
+          "wordIndex": 5
+        },
+        {
+          "text": "7,",
+          "start": 151.76,
+          "end": 152.22,
+          "lineIndex": 1,
+          "wordIndex": 6
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-065",
+    "start": 152.62,
+    "end": 154.22,
+    "lines": [
+      [
+        {
+          "text": "but",
+          "start": 152.62,
+          "end": 152.76,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "sometimes",
+          "start": 152.76,
+          "end": 153.32,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "I",
+          "start": 153.32,
+          "end": 153.66,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "sleep",
+          "start": 153.66,
+          "end": 153.88,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "late.",
+          "start": 153.88,
+          "end": 154.22,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-066",
+    "start": 155.16,
+    "end": 155.48,
+    "lines": [
+      [
+        {
+          "text": "Good.",
+          "start": 155.16,
+          "end": 155.48,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-067",
+    "start": 156.54,
+    "end": 158.84,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 156.54,
+          "end": 156.56,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "on",
+          "start": 156.56,
+          "end": 156.74,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "weekends,",
+          "start": 156.74,
+          "end": 157.18,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 157.68,
+          "end": 157.78,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "wake",
+          "start": 157.78,
+          "end": 157.98,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "up",
+          "start": 157.98,
+          "end": 158.18,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "much",
+          "start": 158.18,
+          "end": 158.5,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "later.",
+          "start": 158.5,
+          "end": 158.84,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-068",
+    "start": 158.84,
+    "end": 160.7,
+    "lines": [
+      [
+        {
+          "text": "Very",
+          "start": 158.84,
+          "end": 160.08,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "natural.",
+          "start": 160.08,
+          "end": 160.7,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-069",
+    "start": 161.54,
+    "end": 164.14,
+    "lines": [
+      [
+        {
+          "text": "Finally,",
+          "start": 161.54,
+          "end": 162.0,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "and",
+          "start": 162.18,
+          "end": 162.2,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "on",
+          "start": 162.2,
+          "end": 162.24,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "my",
+          "start": 162.24,
+          "end": 162.44,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "laziness",
+          "start": 162.44,
+          "end": 163.06,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "has",
+          "start": 163.06,
+          "end": 163.38,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "vocabulary.",
+          "start": 163.38,
+          "end": 164.14,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-070",
+    "start": 165.08,
+    "end": 166.94,
+    "lines": [
+      [
+        {
+          "text": "Yes,",
+          "start": 165.08,
+          "end": 165.32,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "very",
+          "start": 165.74,
+          "end": 165.9,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "useful",
+          "start": 165.9,
+          "end": 166.26,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "vocabulary.",
+          "start": 166.26,
+          "end": 166.94,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-071",
+    "start": 167.68,
+    "end": 169.22,
+    "lines": [
+      [
+        {
+          "text": "Let's",
+          "start": 167.68,
+          "end": 168.08,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "have",
+          "start": 168.08,
+          "end": 168.2,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "a",
+          "start": 168.2,
+          "end": 168.3,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "real",
+          "start": 168.3,
+          "end": 168.52,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "conversation.",
+          "start": 168.52,
+          "end": 169.22,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-072",
+    "start": 169.96,
+    "end": 171.86,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 169.96,
+          "end": 170.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "do",
+          "start": 170.18,
+          "end": 170.34,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 170.34,
+          "end": 170.42,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "usually",
+          "start": 170.42,
+          "end": 170.86,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "do",
+          "start": 170.86,
+          "end": 171.1,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "after",
+          "start": 171.1,
+          "end": 171.46,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 171.46,
+          "end": 171.66,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "wake",
+          "start": 171.66,
+          "end": 171.86,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-073",
+    "start": 171.86,
+    "end": 172.26,
+    "lines": [
+      [
+        {
+          "text": "up?",
+          "start": 171.86,
+          "end": 172.26,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-074",
+    "start": 173.12,
+    "end": 175.54,
+    "lines": [
+      [
+        {
+          "text": "Honestly,",
+          "start": 173.12,
+          "end": 173.64,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 174.0,
+          "end": 174.3,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "check",
+          "start": 174.3,
+          "end": 174.52,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "my",
+          "start": 174.52,
+          "end": 174.76,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "phone",
+          "start": 174.76,
+          "end": 175.0,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "first.",
+          "start": 175.0,
+          "end": 175.54,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-075",
+    "start": 176.34,
+    "end": 176.88,
+    "lines": [
+      [
+        {
+          "text": "Of",
+          "start": 176.34,
+          "end": 176.58,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "course.",
+          "start": 176.58,
+          "end": 176.88,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-076",
+    "start": 177.44,
+    "end": 178.58,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 177.44,
+          "end": 177.88,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 177.88,
+          "end": 178.02,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "get",
+          "start": 178.02,
+          "end": 178.2,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "ready.",
+          "start": 178.2,
+          "end": 178.58,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-077",
+    "start": 179.06,
+    "end": 181.68,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 179.06,
+          "end": 179.4,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "if",
+          "start": 179.4,
+          "end": 179.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "I",
+          "start": 179.56,
+          "end": 179.7,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "have",
+          "start": 179.7,
+          "end": 179.92,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "time,",
+          "start": 179.92,
+          "end": 180.34,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 180.8,
+          "end": 181.08,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "have",
+          "start": 181.08,
+          "end": 181.32,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "breakfast.",
+          "start": 181.32,
+          "end": 181.68,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-078",
+    "start": 182.46,
+    "end": 183.72,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 182.46,
+          "end": 182.98,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "you",
+          "start": 182.98,
+          "end": 183.1,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 183.1,
+          "end": 183.26,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "time?",
+          "start": 183.26,
+          "end": 183.72,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-079",
+    "start": 184.4,
+    "end": 187.08,
+    "lines": [
+      [
+        {
+          "text": "Yes,",
+          "start": 184.4,
+          "end": 184.86,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "sometimes",
+          "start": 185.32,
+          "end": 185.92,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "breakfast",
+          "start": 185.92,
+          "end": 186.48,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "loses.",
+          "start": 186.48,
+          "end": 187.08,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-080",
+    "start": 187.84,
+    "end": 188.44,
+    "lines": [
+      [
+        {
+          "text": "Okay.",
+          "start": 187.84,
+          "end": 188.44,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-081",
+    "start": 188.88,
+    "end": 190.2,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 188.88,
+          "end": 189.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "how",
+          "start": 189.1,
+          "end": 189.26,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "do",
+          "start": 189.26,
+          "end": 189.38,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "you",
+          "start": 189.38,
+          "end": 189.48,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "go",
+          "start": 189.48,
+          "end": 189.62,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "to",
+          "start": 189.62,
+          "end": 189.72,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "college?",
+          "start": 189.72,
+          "end": 190.2,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-082",
+    "start": 191.42,
+    "end": 192.32,
+    "lines": [
+      [
+        {
+          "text": "Usually",
+          "start": 191.42,
+          "end": 191.42,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "by",
+          "start": 191.42,
+          "end": 191.78,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "metro.",
+          "start": 191.78,
+          "end": 192.32,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-083",
+    "start": 192.62,
+    "end": 195.22,
+    "lines": [
+      [
+        {
+          "text": "Sometimes",
+          "start": 192.62,
+          "end": 193.02,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 193.02,
+          "end": 193.98,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "take",
+          "start": 193.98,
+          "end": 194.18,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "a",
+          "start": 194.18,
+          "end": 194.36,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "cab",
+          "start": 194.36,
+          "end": 194.62,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "if",
+          "start": 194.62,
+          "end": 194.78,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "I'm",
+          "start": 194.78,
+          "end": 195.04,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "late.",
+          "start": 195.04,
+          "end": 195.22,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-084",
+    "start": 196.32,
+    "end": 197.6,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 196.32,
+          "end": 196.5,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "are",
+          "start": 196.5,
+          "end": 196.7,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 196.7,
+          "end": 196.94,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "often",
+          "start": 196.94,
+          "end": 197.28,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "late?",
+          "start": 197.28,
+          "end": 197.6,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-085",
+    "start": 198.56,
+    "end": 199.12,
+    "lines": [
+      [
+        {
+          "text": "No",
+          "start": 198.56,
+          "end": 198.68,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "comment.",
+          "start": 198.68,
+          "end": 199.12,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-086",
+    "start": 200.16,
+    "end": 201.02,
+    "lines": [
+      [
+        {
+          "text": "Very",
+          "start": 200.16,
+          "end": 200.44,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "honest.",
+          "start": 200.44,
+          "end": 201.02,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-087",
+    "start": 201.8,
+    "end": 202.96,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 201.8,
+          "end": 201.92,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "about",
+          "start": 201.92,
+          "end": 202.16,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "your",
+          "start": 202.16,
+          "end": 202.42,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "afternoon?",
+          "start": 202.42,
+          "end": 202.96,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-088",
+    "start": 203.92,
+    "end": 207.12,
+    "lines": [
+      [
+        {
+          "text": "After",
+          "start": 203.92,
+          "end": 204.2,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "class,",
+          "start": 204.2,
+          "end": 204.68,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 205.18,
+          "end": 205.62,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually",
+          "start": 205.62,
+          "end": 205.92,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 205.92,
+          "end": 206.22,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "lunch",
+          "start": 206.22,
+          "end": 206.42,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "with",
+          "start": 206.42,
+          "end": 206.7,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "friends.",
+          "start": 206.7,
+          "end": 207.12,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-089",
+    "start": 207.92,
+    "end": 210.22,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 207.92,
+          "end": 208.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 208.18,
+          "end": 209.28,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "come",
+          "start": 209.28,
+          "end": 209.52,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "back",
+          "start": 209.52,
+          "end": 209.8,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "home.",
+          "start": 209.8,
+          "end": 210.22,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-090",
+    "start": 211.24,
+    "end": 212.14,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 211.24,
+          "end": 211.44,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 211.44,
+          "end": 211.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 211.56,
+          "end": 211.72,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "evening?",
+          "start": 211.72,
+          "end": 212.14,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-091",
+    "start": 212.14,
+    "end": 213.58,
+    "lines": [
+      [
+        {
+          "text": "It",
+          "start": 212.14,
+          "end": 213.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "depends.",
+          "start": 213.18,
+          "end": 213.58,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-092",
+    "start": 214.1,
+    "end": 217.0,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 214.1,
+          "end": 214.66,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 214.66,
+          "end": 214.82,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 214.82,
+          "end": 215.06,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "work,",
+          "start": 215.06,
+          "end": 215.42,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 215.8,
+          "end": 216.26,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "study",
+          "start": 216.26,
+          "end": 216.6,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "for",
+          "start": 216.6,
+          "end": 216.88,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "a",
+          "start": 216.88,
+          "end": 217.0,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-093",
+    "start": 217.0,
+    "end": 217.28,
+    "lines": [
+      [
+        {
+          "text": "while.",
+          "start": 217.0,
+          "end": 217.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-094",
+    "start": 217.94,
+    "end": 221.82,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 217.94,
+          "end": 218.26,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "not,",
+          "start": 218.26,
+          "end": 218.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 218.88,
+          "end": 219.64,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "watch",
+          "start": 219.64,
+          "end": 219.92,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "something",
+          "start": 219.92,
+          "end": 220.46,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "or",
+          "start": 220.46,
+          "end": 221.32,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "talk",
+          "start": 221.32,
+          "end": 221.62,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "to",
+          "start": 221.62,
+          "end": 221.82,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-095",
+    "start": 221.82,
+    "end": 222.38,
+    "lines": [
+      [
+        {
+          "text": "friends.",
+          "start": 221.82,
+          "end": 222.38,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-096",
+    "start": 223.32,
+    "end": 223.54,
+    "lines": [
+      [
+        {
+          "text": "Good.",
+          "start": 223.32,
+          "end": 223.54,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-097",
+    "start": 224.16,
+    "end": 225.94,
+    "lines": [
+      [
+        {
+          "text": "You",
+          "start": 224.16,
+          "end": 224.3,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "used,",
+          "start": 224.3,
+          "end": 224.82,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "it",
+          "start": 225.06,
+          "end": 225.48,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "depends.",
+          "start": 225.48,
+          "end": 225.94,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-098",
+    "start": 226.68,
+    "end": 229.9,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 226.68,
+          "end": 227.0,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "if",
+          "start": 227.0,
+          "end": 227.72,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "I",
+          "start": 227.72,
+          "end": 227.92,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "have",
+          "start": 227.92,
+          "end": 228.16,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "work,",
+          "start": 228.16,
+          "end": 228.64,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ],
+      [
+        {
+          "text": "that",
+          "start": 229.12,
+          "end": 229.42,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "makes",
+          "start": 229.42,
+          "end": 229.66,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "your",
+          "start": 229.66,
+          "end": 229.9,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-099",
+    "start": 229.9,
+    "end": 231.18,
+    "lines": [
+      [
+        {
+          "text": "answer",
+          "start": 229.9,
+          "end": 230.22,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "sound",
+          "start": 230.22,
+          "end": 230.64,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "natural.",
+          "start": 230.64,
+          "end": 231.18,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-100",
+    "start": 232.16,
+    "end": 233.58,
+    "lines": [
+      [
+        {
+          "text": "Because",
+          "start": 232.16,
+          "end": 232.4,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "real",
+          "start": 232.4,
+          "end": 232.78,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "life",
+          "start": 232.78,
+          "end": 233.04,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "changes.",
+          "start": 233.04,
+          "end": 233.58,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-101",
+    "start": 234.66,
+    "end": 235.18,
+    "lines": [
+      [
+        {
+          "text": "Exactly.",
+          "start": 234.66,
+          "end": 235.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-102",
+    "start": 235.56,
+    "end": 237.06,
+    "lines": [
+      [
+        {
+          "text": "A",
+          "start": 235.56,
+          "end": 235.64,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "routine",
+          "start": 235.64,
+          "end": 235.94,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "is",
+          "start": 235.94,
+          "end": 236.2,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "not",
+          "start": 236.2,
+          "end": 236.36,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "a",
+          "start": 236.36,
+          "end": 236.48,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "timetable.",
+          "start": 236.48,
+          "end": 237.06,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-103",
+    "start": 237.9,
+    "end": 239.92,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 237.9,
+          "end": 238.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "do",
+          "start": 238.18,
+          "end": 238.32,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 238.32,
+          "end": 238.42,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "usually",
+          "start": 238.42,
+          "end": 238.86,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "do",
+          "start": 238.86,
+          "end": 239.1,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "before",
+          "start": 239.1,
+          "end": 239.42,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "sleeping?",
+          "start": 239.42,
+          "end": 239.92,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-104",
+    "start": 239.92,
+    "end": 243.02,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 239.92,
+          "end": 241.06,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "tell",
+          "start": 241.06,
+          "end": 241.26,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "myself",
+          "start": 241.26,
+          "end": 241.72,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "I'll",
+          "start": 241.72,
+          "end": 242.14,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "sleep",
+          "start": 242.14,
+          "end": 242.38,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "early",
+          "start": 242.38,
+          "end": 242.7,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "today.",
+          "start": 242.7,
+          "end": 243.02,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-105",
+    "start": 243.94,
+    "end": 244.6,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 243.94,
+          "end": 244.22,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "then?",
+          "start": 244.22,
+          "end": 244.6,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-106",
+    "start": 245.6,
+    "end": 246.58,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 245.6,
+          "end": 245.6,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "watch",
+          "start": 245.6,
+          "end": 245.84,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "one",
+          "start": 245.84,
+          "end": 246.16,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "video.",
+          "start": 246.16,
+          "end": 246.58,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-107",
+    "start": 247.02,
+    "end": 247.62,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 247.02,
+          "end": 247.22,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "another.",
+          "start": 247.22,
+          "end": 247.62,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-108",
+    "start": 248.08,
+    "end": 248.62,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 248.08,
+          "end": 248.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "another.",
+          "start": 248.18,
+          "end": 248.62,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-109",
+    "start": 249.6,
+    "end": 250.64,
+    "lines": [
+      [
+        {
+          "text": "Very",
+          "start": 249.6,
+          "end": 250.04,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "realistic.",
+          "start": 250.04,
+          "end": 250.64,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-110",
+    "start": 251.62,
+    "end": 251.98,
+    "lines": [
+      [
+        {
+          "text": "Final.",
+          "start": 251.62,
+          "end": 251.98,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-111",
+    "start": 252.36,
+    "end": 253.9,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 252.36,
+          "end": 252.66,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "sleep",
+          "start": 252.66,
+          "end": 252.9,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "around",
+          "start": 252.9,
+          "end": 253.14,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "11",
+          "start": 253.14,
+          "end": 253.38,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": ".30.",
+          "start": 253.38,
+          "end": 253.9,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-112",
+    "start": 254.32,
+    "end": 255.36,
+    "lines": [
+      [
+        {
+          "text": "Sometimes",
+          "start": 254.32,
+          "end": 254.88,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "12.",
+          "start": 254.88,
+          "end": 255.36,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-113",
+    "start": 256.24,
+    "end": 256.76,
+    "lines": [
+      [
+        {
+          "text": "See?",
+          "start": 256.24,
+          "end": 256.76,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-114",
+    "start": 257.08,
+    "end": 259.5,
+    "lines": [
+      [
+        {
+          "text": "That",
+          "start": 257.08,
+          "end": 257.3,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "already",
+          "start": 257.3,
+          "end": 257.66,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "sounds",
+          "start": 257.66,
+          "end": 258.08,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "like",
+          "start": 258.08,
+          "end": 258.28,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "a",
+          "start": 258.28,
+          "end": 258.4,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "real",
+          "start": 258.4,
+          "end": 258.62,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "person",
+          "start": 258.62,
+          "end": 259.02,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "talking.",
+          "start": 259.02,
+          "end": 259.5,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-115",
+    "start": 259.98,
+    "end": 261.32,
+    "lines": [
+      [
+        {
+          "text": "Not",
+          "start": 259.98,
+          "end": 260.16,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "a",
+          "start": 260.16,
+          "end": 260.28,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "memorized",
+          "start": 260.28,
+          "end": 260.68,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "answer.",
+          "start": 260.68,
+          "end": 261.32,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-116",
+    "start": 262.22,
+    "end": 264.68,
+    "lines": [
+      [
+        {
+          "text": "Let's",
+          "start": 262.22,
+          "end": 262.62,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "keep",
+          "start": 262.62,
+          "end": 262.78,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "some",
+          "start": 262.78,
+          "end": 263.1,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "useful",
+          "start": 263.1,
+          "end": 263.54,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "phrases",
+          "start": 263.54,
+          "end": 264.04,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "from",
+          "start": 264.04,
+          "end": 264.32,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "today.",
+          "start": 264.32,
+          "end": 264.68,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-117",
+    "start": 265.28,
+    "end": 266.06,
+    "lines": [
+      [
+        {
+          "text": "Listen",
+          "start": 265.28,
+          "end": 265.5,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "carefully.",
+          "start": 265.5,
+          "end": 266.06,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-118",
+    "start": 266.8,
+    "end": 267.92,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 266.8,
+          "end": 266.92,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually...",
+          "start": 266.92,
+          "end": 267.92,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-119",
+    "start": 267.92,
+    "end": 269.54,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 267.92,
+          "end": 268.6,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually...",
+          "start": 268.6,
+          "end": 269.54,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-120",
+    "start": 269.54,
+    "end": 271.22,
+    "lines": [
+      [
+        {
+          "text": "Most",
+          "start": 269.54,
+          "end": 270.52,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "days.",
+          "start": 270.52,
+          "end": 271.22,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-121",
+    "start": 271.62,
+    "end": 272.82,
+    "lines": [
+      [
+        {
+          "text": "Most",
+          "start": 271.62,
+          "end": 272.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "days.",
+          "start": 272.28,
+          "end": 272.82,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-122",
+    "start": 273.7,
+    "end": 274.64,
+    "lines": [
+      [
+        {
+          "text": "After",
+          "start": 273.7,
+          "end": 274.24,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "that.",
+          "start": 274.24,
+          "end": 274.64,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-123",
+    "start": 275.54,
+    "end": 276.24,
+    "lines": [
+      [
+        {
+          "text": "After",
+          "start": 275.54,
+          "end": 275.86,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "that.",
+          "start": 275.86,
+          "end": 276.24,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-124",
+    "start": 277.4,
+    "end": 278.28,
+    "lines": [
+      [
+        {
+          "text": "Around",
+          "start": 277.4,
+          "end": 277.68,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "8.",
+          "start": 277.68,
+          "end": 278.28,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-125",
+    "start": 279.12,
+    "end": 279.9,
+    "lines": [
+      [
+        {
+          "text": "Around",
+          "start": 279.12,
+          "end": 279.34,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "8.",
+          "start": 279.34,
+          "end": 279.9,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-126",
+    "start": 280.84,
+    "end": 281.96,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 280.84,
+          "end": 281.24,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 281.24,
+          "end": 281.38,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 281.38,
+          "end": 281.56,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "time.",
+          "start": 281.56,
+          "end": 281.96,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-127",
+    "start": 282.64,
+    "end": 283.82,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 282.64,
+          "end": 283.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 283.1,
+          "end": 283.24,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 283.24,
+          "end": 283.44,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "time.",
+          "start": 283.44,
+          "end": 283.82,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-128",
+    "start": 284.78,
+    "end": 285.64,
+    "lines": [
+      [
+        {
+          "text": "It",
+          "start": 284.78,
+          "end": 285.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "depends.",
+          "start": 285.1,
+          "end": 285.64,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-129",
+    "start": 286.52,
+    "end": 287.38,
+    "lines": [
+      [
+        {
+          "text": "It",
+          "start": 286.52,
+          "end": 286.8,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "depends.",
+          "start": 286.8,
+          "end": 287.38,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-130",
+    "start": 288.3,
+    "end": 289.6,
+    "lines": [
+      [
+        {
+          "text": "Usually",
+          "start": 288.3,
+          "end": 288.78,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 288.78,
+          "end": 289.1,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 289.1,
+          "end": 289.2,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "evening?",
+          "start": 289.2,
+          "end": 289.6,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-131",
+    "start": 290.22,
+    "end": 291.42,
+    "lines": [
+      [
+        {
+          "text": "Usually",
+          "start": 290.22,
+          "end": 290.68,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 290.68,
+          "end": 290.96,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 290.96,
+          "end": 291.06,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "evening.",
+          "start": 291.06,
+          "end": 291.42,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-132",
+    "start": 292.5,
+    "end": 292.74,
+    "lines": [
+      [
+        {
+          "text": "Good.",
+          "start": 292.5,
+          "end": 292.74,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-133",
+    "start": 293.14,
+    "end": 295.52,
+    "lines": [
+      [
+        {
+          "text": "These",
+          "start": 293.14,
+          "end": 293.3,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "small",
+          "start": 293.3,
+          "end": 293.66,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "phrases",
+          "start": 293.66,
+          "end": 294.1,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "help",
+          "start": 294.1,
+          "end": 294.46,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "your",
+          "start": 294.46,
+          "end": 294.72,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "English",
+          "start": 294.72,
+          "end": 295.14,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "flow.",
+          "start": 295.14,
+          "end": 295.52,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-134",
+    "start": 295.52,
+    "end": 296.78,
+    "lines": [
+      [
+        {
+          "text": "OK.",
+          "start": 295.52,
+          "end": 296.78,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-135",
+    "start": 297.4,
+    "end": 297.84,
+    "lines": [
+      [
+        {
+          "text": "Your",
+          "start": 297.4,
+          "end": 297.54,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "turn.",
+          "start": 297.54,
+          "end": 297.84,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-136",
+    "start": 298.38,
+    "end": 299.14,
+    "lines": [
+      [
+        {
+          "text": "Don't",
+          "start": 298.38,
+          "end": 298.62,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "just",
+          "start": 298.62,
+          "end": 298.8,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "listen.",
+          "start": 298.8,
+          "end": 299.14,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-137",
+    "start": 299.46,
+    "end": 300.34,
+    "lines": [
+      [
+        {
+          "text": "Speak",
+          "start": 299.46,
+          "end": 299.74,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "with",
+          "start": 299.74,
+          "end": 300.0,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "us.",
+          "start": 300.0,
+          "end": 300.34,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-138",
+    "start": 301.02,
+    "end": 301.32,
+    "lines": [
+      [
+        {
+          "text": "Ready?",
+          "start": 301.02,
+          "end": 301.32,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-139",
+    "start": 302.36,
+    "end": 303.2,
+    "lines": [
+      [
+        {
+          "text": "Question",
+          "start": 302.36,
+          "end": 302.74,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "1.",
+          "start": 302.74,
+          "end": 303.2,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-140",
+    "start": 303.82,
+    "end": 305.42,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 303.82,
+          "end": 303.92,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "time",
+          "start": 303.92,
+          "end": 304.16,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "do",
+          "start": 304.16,
+          "end": 304.34,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "you",
+          "start": 304.34,
+          "end": 304.42,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually",
+          "start": 304.42,
+          "end": 304.86,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "wake",
+          "start": 304.86,
+          "end": 305.1,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "up?",
+          "start": 305.1,
+          "end": 305.42,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-141",
+    "start": 305.92,
+    "end": 307.1,
+    "lines": [
+      [
+        {
+          "text": "Start",
+          "start": 305.92,
+          "end": 306.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "with...",
+          "start": 306.18,
+          "end": 307.1,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-142",
+    "start": 307.1,
+    "end": 309.56,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 307.1,
+          "end": 307.2,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually",
+          "start": 307.2,
+          "end": 307.52,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "wake",
+          "start": 307.52,
+          "end": 307.86,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "up",
+          "start": 307.86,
+          "end": 308.12,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "around...",
+          "start": 308.12,
+          "end": 309.56,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-143",
+    "start": 309.56,
+    "end": 310.9,
+    "lines": [
+      [
+        {
+          "text": "Say",
+          "start": 309.56,
+          "end": 310.04,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "your",
+          "start": 310.04,
+          "end": 310.44,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "answer.",
+          "start": 310.44,
+          "end": 310.9,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-144",
+    "start": 311.34,
+    "end": 311.68,
+    "lines": [
+      [
+        {
+          "text": "When",
+          "start": 311.34,
+          "end": 311.46,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "may.",
+          "start": 311.46,
+          "end": 311.68,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-145",
+    "start": 312.52,
+    "end": 313.44,
+    "lines": [
+      [
+        {
+          "text": "Question",
+          "start": 312.52,
+          "end": 312.98,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "2.",
+          "start": 312.98,
+          "end": 313.44,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-146",
+    "start": 314.2,
+    "end": 315.48,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 314.2,
+          "end": 314.36,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "do",
+          "start": 314.36,
+          "end": 314.52,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 314.52,
+          "end": 314.64,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "do",
+          "start": 314.64,
+          "end": 314.8,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "after",
+          "start": 314.8,
+          "end": 315.18,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "that?",
+          "start": 315.18,
+          "end": 315.48,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-147",
+    "start": 316.1,
+    "end": 317.48,
+    "lines": [
+      [
+        {
+          "text": "Start",
+          "start": 316.1,
+          "end": 316.46,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "with...",
+          "start": 316.46,
+          "end": 317.48,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-148",
+    "start": 317.48,
+    "end": 318.24,
+    "lines": [
+      [
+        {
+          "text": "after",
+          "start": 317.48,
+          "end": 317.9,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "that.",
+          "start": 317.9,
+          "end": 318.24,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-149",
+    "start": 319.32,
+    "end": 320.0,
+    "lines": [
+      [
+        {
+          "text": "Good.",
+          "start": 319.32,
+          "end": 320.0,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-150",
+    "start": 320.18,
+    "end": 320.96,
+    "lines": [
+      [
+        {
+          "text": "Question",
+          "start": 320.18,
+          "end": 320.52,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "3.",
+          "start": 320.52,
+          "end": 320.96,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-151",
+    "start": 321.64,
+    "end": 323.4,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 321.64,
+          "end": 321.78,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "do",
+          "start": 321.78,
+          "end": 321.94,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 321.94,
+          "end": 322.08,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "usually",
+          "start": 322.08,
+          "end": 322.54,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "do",
+          "start": 322.54,
+          "end": 322.82,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 322.82,
+          "end": 322.98,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 322.98,
+          "end": 323.08,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "evening?",
+          "start": 323.08,
+          "end": 323.4,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-152",
+    "start": 323.4,
+    "end": 325.48,
+    "lines": [
+      [
+        {
+          "text": "Start",
+          "start": 323.4,
+          "end": 324.02,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "with...",
+          "start": 324.02,
+          "end": 325.48,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-153",
+    "start": 325.48,
+    "end": 326.62,
+    "lines": [
+      [
+        {
+          "text": "usually",
+          "start": 325.48,
+          "end": 325.8,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 325.8,
+          "end": 326.12,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 326.12,
+          "end": 326.22,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "evening.",
+          "start": 326.22,
+          "end": 326.62,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-154",
+    "start": 327.72,
+    "end": 328.84,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 327.72,
+          "end": 328.26,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "one",
+          "start": 328.26,
+          "end": 328.48,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "more.",
+          "start": 328.48,
+          "end": 328.84,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-155",
+    "start": 329.72,
+    "end": 331.18,
+    "lines": [
+      [
+        {
+          "text": "What",
+          "start": 329.72,
+          "end": 329.9,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "do",
+          "start": 329.9,
+          "end": 330.04,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 330.04,
+          "end": 330.14,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "do",
+          "start": 330.14,
+          "end": 330.3,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "if",
+          "start": 330.3,
+          "end": 330.56,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "you",
+          "start": 330.56,
+          "end": 330.66,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 330.66,
+          "end": 330.86,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "free",
+          "start": 330.86,
+          "end": 331.18,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-156",
+    "start": 331.18,
+    "end": 331.6,
+    "lines": [
+      [
+        {
+          "text": "time?",
+          "start": 331.18,
+          "end": 331.6,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-157",
+    "start": 332.54,
+    "end": 333.4,
+    "lines": [
+      [
+        {
+          "text": "Start",
+          "start": 332.54,
+          "end": 332.76,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "with...",
+          "start": 332.76,
+          "end": 333.4,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-158",
+    "start": 334.32,
+    "end": 335.54,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 334.32,
+          "end": 334.52,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 334.52,
+          "end": 334.7,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 334.7,
+          "end": 334.98,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "time.",
+          "start": 334.98,
+          "end": 335.54,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-159",
+    "start": 336.34,
+    "end": 336.78,
+    "lines": [
+      [
+        {
+          "text": "Nice.",
+          "start": 336.34,
+          "end": 336.78,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-160",
+    "start": 337.02,
+    "end": 339.58,
+    "lines": [
+      [
+        {
+          "text": "That",
+          "start": 337.02,
+          "end": 337.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "is",
+          "start": 337.1,
+          "end": 337.3,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "already",
+          "start": 337.3,
+          "end": 337.82,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "enough",
+          "start": 337.82,
+          "end": 338.24,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "for",
+          "start": 338.24,
+          "end": 338.5,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "a",
+          "start": 338.5,
+          "end": 338.62,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "short",
+          "start": 338.62,
+          "end": 338.84,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "conversation.",
+          "start": 338.84,
+          "end": 339.58,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-161",
+    "start": 340.8,
+    "end": 341.52,
+    "lines": [
+      [
+        {
+          "text": "Let's",
+          "start": 340.8,
+          "end": 341.14,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "compare.",
+          "start": 341.14,
+          "end": 341.52,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-162",
+    "start": 342.06,
+    "end": 342.68,
+    "lines": [
+      [
+        {
+          "text": "Old",
+          "start": 342.06,
+          "end": 342.24,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "version.",
+          "start": 342.24,
+          "end": 342.68,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-163",
+    "start": 343.28,
+    "end": 344.26,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 343.28,
+          "end": 343.36,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "wake",
+          "start": 343.36,
+          "end": 343.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "up",
+          "start": 343.56,
+          "end": 343.74,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "at",
+          "start": 343.74,
+          "end": 343.86,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "7.",
+          "start": 343.86,
+          "end": 344.26,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-164",
+    "start": 344.58,
+    "end": 345.56,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 344.58,
+          "end": 344.7,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 344.7,
+          "end": 344.84,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "brush",
+          "start": 344.84,
+          "end": 345.04,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "my",
+          "start": 345.04,
+          "end": 345.32,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "teeth.",
+          "start": 345.32,
+          "end": 345.56,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-165",
+    "start": 345.96,
+    "end": 346.84,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 345.96,
+          "end": 346.08,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 346.08,
+          "end": 346.22,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "take",
+          "start": 346.22,
+          "end": 346.42,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "a",
+          "start": 346.42,
+          "end": 346.56,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "bath.",
+          "start": 346.56,
+          "end": 346.84,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-166",
+    "start": 347.22,
+    "end": 348.16,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 347.22,
+          "end": 347.34,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 347.34,
+          "end": 347.5,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "eat",
+          "start": 347.5,
+          "end": 347.68,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "breakfast.",
+          "start": 347.68,
+          "end": 348.16,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-167",
+    "start": 349.22,
+    "end": 349.86,
+    "lines": [
+      [
+        {
+          "text": "Robot",
+          "start": 349.22,
+          "end": 349.46,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "origin.",
+          "start": 349.46,
+          "end": 349.86,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-168",
+    "start": 350.7,
+    "end": 352.16,
+    "lines": [
+      [
+        {
+          "text": "Now",
+          "start": 350.7,
+          "end": 351.14,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "the",
+          "start": 351.14,
+          "end": 351.28,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "natural",
+          "start": 351.28,
+          "end": 351.7,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "version.",
+          "start": 351.7,
+          "end": 352.16,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-169",
+    "start": 352.16,
+    "end": 355.36,
+    "lines": [
+      [
+        {
+          "text": "Most",
+          "start": 352.16,
+          "end": 353.36,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "days,",
+          "start": 353.36,
+          "end": 353.84,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 354.18,
+          "end": 354.18,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "wake",
+          "start": 354.18,
+          "end": 354.34,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "up",
+          "start": 354.34,
+          "end": 354.5,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "around",
+          "start": 354.5,
+          "end": 354.74,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "7.",
+          "start": 354.74,
+          "end": 355.36,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-170",
+    "start": 355.86,
+    "end": 356.82,
+    "lines": [
+      [
+        {
+          "text": "Then",
+          "start": 355.86,
+          "end": 356.1,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 356.1,
+          "end": 356.24,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "get",
+          "start": 356.24,
+          "end": 356.4,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "ready.",
+          "start": 356.4,
+          "end": 356.82,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-171",
+    "start": 357.5,
+    "end": 359.78,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 357.5,
+          "end": 357.66,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "after",
+          "start": 357.66,
+          "end": 358.0,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "that,",
+          "start": 358.0,
+          "end": 358.3,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 358.5,
+          "end": 359.1,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "have",
+          "start": 359.1,
+          "end": 359.3,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "breakfast.",
+          "start": 359.3,
+          "end": 359.78,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-172",
+    "start": 360.56,
+    "end": 363.44,
+    "lines": [
+      [
+        {
+          "text": "If",
+          "start": 360.56,
+          "end": 360.8,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I'm",
+          "start": 360.8,
+          "end": 361.1,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "running",
+          "start": 361.1,
+          "end": 361.3,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "late,",
+          "start": 361.3,
+          "end": 361.64,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 362.16,
+          "end": 362.42,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "just",
+          "start": 362.42,
+          "end": 362.6,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "leave",
+          "start": 362.6,
+          "end": 362.9,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "quickly.",
+          "start": 362.9,
+          "end": 363.44,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-173",
+    "start": 364.4,
+    "end": 365.08,
+    "lines": [
+      [
+        {
+          "text": "Much",
+          "start": 364.4,
+          "end": 364.68,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "better.",
+          "start": 364.68,
+          "end": 365.08,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-174",
+    "start": 365.58,
+    "end": 367.22,
+    "lines": [
+      [
+        {
+          "text": "It",
+          "start": 365.58,
+          "end": 366.0,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "sounds",
+          "start": 366.0,
+          "end": 366.3,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "more",
+          "start": 366.3,
+          "end": 366.62,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "like",
+          "start": 366.62,
+          "end": 366.84,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "me.",
+          "start": 366.84,
+          "end": 367.22,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-175",
+    "start": 368.02,
+    "end": 371.04,
+    "lines": [
+      [
+        {
+          "text": "That",
+          "start": 368.02,
+          "end": 368.36,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "is",
+          "start": 368.36,
+          "end": 368.54,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "exactly",
+          "start": 368.54,
+          "end": 369.12,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "the",
+          "start": 369.12,
+          "end": 369.36,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "goal",
+          "start": 369.36,
+          "end": 369.66,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "your",
+          "start": 369.66,
+          "end": 370.26,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "English",
+          "start": 370.26,
+          "end": 370.7,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "should",
+          "start": 370.7,
+          "end": 371.04,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-176",
+    "start": 371.04,
+    "end": 371.96,
+    "lines": [
+      [
+        {
+          "text": "sound",
+          "start": 371.04,
+          "end": 371.38,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "like",
+          "start": 371.38,
+          "end": 371.58,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you.",
+          "start": 371.58,
+          "end": 371.96,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-177",
+    "start": 372.74,
+    "end": 374.54,
+    "lines": [
+      [
+        {
+          "text": "Here",
+          "start": 372.74,
+          "end": 373.06,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "is",
+          "start": 373.06,
+          "end": 373.28,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "your",
+          "start": 373.28,
+          "end": 373.4,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "challenge",
+          "start": 373.4,
+          "end": 373.8,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "for",
+          "start": 373.8,
+          "end": 374.14,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "today.",
+          "start": 374.14,
+          "end": 374.54,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-178",
+    "start": 375.24,
+    "end": 378.18,
+    "lines": [
+      [
+        {
+          "text": "Talk",
+          "start": 375.24,
+          "end": 375.42,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "about",
+          "start": 375.42,
+          "end": 375.76,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "your",
+          "start": 375.76,
+          "end": 376.02,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "routine",
+          "start": 376.02,
+          "end": 376.5,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "for",
+          "start": 376.5,
+          "end": 377.42,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "one",
+          "start": 377.42,
+          "end": 377.82,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "minute.",
+          "start": 377.82,
+          "end": 378.18,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-179",
+    "start": 378.84,
+    "end": 379.9,
+    "lines": [
+      [
+        {
+          "text": "Only",
+          "start": 378.84,
+          "end": 379.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "one",
+          "start": 379.28,
+          "end": 379.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "minute.",
+          "start": 379.56,
+          "end": 379.9,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-180",
+    "start": 379.9,
+    "end": 381.18,
+    "lines": [
+      [
+        {
+          "text": "Yes.",
+          "start": 379.9,
+          "end": 381.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-181",
+    "start": 381.68,
+    "end": 382.34,
+    "lines": [
+      [
+        {
+          "text": "Keep",
+          "start": 381.68,
+          "end": 381.8,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "it",
+          "start": 381.8,
+          "end": 381.98,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "simple.",
+          "start": 381.98,
+          "end": 382.34,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-182",
+    "start": 382.78,
+    "end": 383.62,
+    "lines": [
+      [
+        {
+          "text": "Morning",
+          "start": 382.78,
+          "end": 383.0,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "afternoon.",
+          "start": 383.0,
+          "end": 383.62,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-183",
+    "start": 384.34,
+    "end": 384.88,
+    "lines": [
+      [
+        {
+          "text": "Evening.",
+          "start": 384.34,
+          "end": 384.88,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-184",
+    "start": 385.28,
+    "end": 385.48,
+    "lines": [
+      [
+        {
+          "text": "Night.",
+          "start": 385.28,
+          "end": 385.48,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-185",
+    "start": 386.2,
+    "end": 387.8,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 386.2,
+          "end": 386.54,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "use",
+          "start": 386.54,
+          "end": 386.8,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "today's",
+          "start": 386.8,
+          "end": 387.4,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "phrases.",
+          "start": 387.4,
+          "end": 387.8,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-186",
+    "start": 388.8,
+    "end": 389.24,
+    "lines": [
+      [
+        {
+          "text": "Exactly.",
+          "start": 388.8,
+          "end": 389.24,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-187",
+    "start": 390.16,
+    "end": 393.1,
+    "lines": [
+      [
+        {
+          "text": "For",
+          "start": 390.16,
+          "end": 390.28,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "example,",
+          "start": 390.28,
+          "end": 390.78,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "most",
+          "start": 391.44,
+          "end": 391.72,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "days",
+          "start": 391.72,
+          "end": 392.08,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "I",
+          "start": 392.08,
+          "end": 392.44,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "wake",
+          "start": 392.44,
+          "end": 392.64,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "up",
+          "start": 392.64,
+          "end": 392.88,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "around",
+          "start": 392.88,
+          "end": 393.1,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-188",
+    "start": 393.1,
+    "end": 393.54,
+    "lines": [
+      [
+        {
+          "text": "7.",
+          "start": 393.1,
+          "end": 393.54,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-189",
+    "start": 394.08,
+    "end": 396.22,
+    "lines": [
+      [
+        {
+          "text": "After",
+          "start": 394.08,
+          "end": 394.48,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "that,",
+          "start": 394.48,
+          "end": 394.76,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 395.0,
+          "end": 395.14,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "get",
+          "start": 395.14,
+          "end": 395.28,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "ready",
+          "start": 395.28,
+          "end": 395.5,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "for",
+          "start": 395.5,
+          "end": 395.72,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "college.",
+          "start": 395.72,
+          "end": 396.22,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-190",
+    "start": 396.9,
+    "end": 399.26,
+    "lines": [
+      [
+        {
+          "text": "Usually",
+          "start": 396.9,
+          "end": 397.24,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 397.24,
+          "end": 397.5,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 397.5,
+          "end": 397.58,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "afternoon,",
+          "start": 397.58,
+          "end": 398.16,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ],
+      [
+        {
+          "text": "I'm",
+          "start": 398.6,
+          "end": 398.82,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 398.82,
+          "end": 398.9,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "class.",
+          "start": 398.9,
+          "end": 399.26,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-191",
+    "start": 399.94,
+    "end": 402.48,
+    "lines": [
+      [
+        {
+          "text": "In",
+          "start": 399.94,
+          "end": 400.06,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "the",
+          "start": 400.06,
+          "end": 400.2,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "evening,",
+          "start": 400.2,
+          "end": 400.68,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 401.12,
+          "end": 401.34,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "study",
+          "start": 401.34,
+          "end": 401.76,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "or",
+          "start": 401.76,
+          "end": 402.06,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "relax.",
+          "start": 402.06,
+          "end": 402.48,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-192",
+    "start": 403.16,
+    "end": 406.2,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 403.16,
+          "end": 403.3,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "at",
+          "start": 403.3,
+          "end": 403.46,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "night,",
+          "start": 403.46,
+          "end": 403.82,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "I",
+          "start": 404.24,
+          "end": 404.44,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "usually",
+          "start": 404.44,
+          "end": 404.98,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "sleep",
+          "start": 404.98,
+          "end": 405.36,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "around",
+          "start": 405.36,
+          "end": 405.72,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "11.",
+          "start": 405.72,
+          "end": 406.2,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-193",
+    "start": 407.04,
+    "end": 407.58,
+    "lines": [
+      [
+        {
+          "text": "Simple.",
+          "start": 407.04,
+          "end": 407.58,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-194",
+    "start": 408.3,
+    "end": 410.34,
+    "lines": [
+      [
+        {
+          "text": "Very",
+          "start": 408.3,
+          "end": 408.8,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "simple",
+          "start": 408.8,
+          "end": 409.3,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "and",
+          "start": 409.3,
+          "end": 409.84,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "useful.",
+          "start": 409.84,
+          "end": 410.34,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-195",
+    "start": 411.26,
+    "end": 414.24,
+    "lines": [
+      [
+        {
+          "text": "So",
+          "start": 411.26,
+          "end": 411.46,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "remember,",
+          "start": 411.46,
+          "end": 411.96,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "you",
+          "start": 412.56,
+          "end": 412.66,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "don't",
+          "start": 412.66,
+          "end": 412.96,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "need",
+          "start": 412.96,
+          "end": 413.14,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "a",
+          "start": 413.14,
+          "end": 413.28,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "textbook",
+          "start": 413.28,
+          "end": 413.72,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "answer.",
+          "start": 413.72,
+          "end": 414.24,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-196",
+    "start": 414.96,
+    "end": 416.28,
+    "lines": [
+      [
+        {
+          "text": "Use",
+          "start": 414.96,
+          "end": 415.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "natural",
+          "start": 415.18,
+          "end": 415.7,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "phrases.",
+          "start": 415.7,
+          "end": 416.28,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-197",
+    "start": 417.14,
+    "end": 420.9,
+    "lines": [
+      [
+        {
+          "text": "Say,",
+          "start": 417.14,
+          "end": 417.42,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 417.9,
+          "end": 418.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "usually,",
+          "start": 418.56,
+          "end": 419.1,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "most",
+          "start": 419.84,
+          "end": 420.46,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "days.",
+          "start": 420.46,
+          "end": 420.9,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-198",
+    "start": 421.64,
+    "end": 425.46,
+    "lines": [
+      [
+        {
+          "text": "After",
+          "start": 421.64,
+          "end": 422.18,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "that,",
+          "start": 422.18,
+          "end": 422.52,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "if",
+          "start": 422.94,
+          "end": 423.3,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "I",
+          "start": 423.3,
+          "end": 423.46,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "have",
+          "start": 423.46,
+          "end": 423.66,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "time,",
+          "start": 423.66,
+          "end": 424.04,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "it",
+          "start": 424.78,
+          "end": 425.06,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "depends.",
+          "start": 425.06,
+          "end": 425.46,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-199",
+    "start": 426.42,
+    "end": 432.74,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 426.42,
+          "end": 426.74,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "don't",
+          "start": 426.74,
+          "end": 427.14,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "say,",
+          "start": 427.14,
+          "end": 427.52,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "then,",
+          "start": 427.94,
+          "end": 428.68,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "then,",
+          "start": 429.4,
+          "end": 429.86,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "then,",
+          "start": 430.38,
+          "end": 430.94,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "20",
+          "start": 431.84,
+          "end": 432.2,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "times.",
+          "start": 432.2,
+          "end": 432.74,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-200",
+    "start": 433.46,
+    "end": 434.12,
+    "lines": [
+      [
+        {
+          "text": "Exactly.",
+          "start": 433.46,
+          "end": 434.12,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-201",
+    "start": 434.12,
+    "end": 436.3,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 434.12,
+          "end": 434.76,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "learned",
+          "start": 434.76,
+          "end": 435.46,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "something",
+          "start": 435.46,
+          "end": 435.9,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "today.",
+          "start": 435.9,
+          "end": 436.3,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-202",
+    "start": 437.16,
+    "end": 438.34,
+    "lines": [
+      [
+        {
+          "text": "That's",
+          "start": 437.16,
+          "end": 437.68,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "a",
+          "start": 437.68,
+          "end": 437.76,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "good",
+          "start": 437.76,
+          "end": 437.88,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "sign.",
+          "start": 437.88,
+          "end": 438.34,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-203",
+    "start": 439.12,
+    "end": 439.96,
+    "lines": [
+      [
+        {
+          "text": "Very",
+          "start": 439.12,
+          "end": 439.48,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "funny.",
+          "start": 439.48,
+          "end": 439.96,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-204",
+    "start": 441.08,
+    "end": 443.78,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 441.08,
+          "end": 441.14,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "in",
+          "start": 441.14,
+          "end": 441.32,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "the",
+          "start": 441.32,
+          "end": 441.46,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "next",
+          "start": 441.46,
+          "end": 441.76,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "episode,",
+          "start": 441.76,
+          "end": 442.38,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ],
+      [
+        {
+          "text": "we're",
+          "start": 442.98,
+          "end": 443.1,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "talking",
+          "start": 443.1,
+          "end": 443.46,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "about",
+          "start": 443.46,
+          "end": 443.78,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-205",
+    "start": 443.78,
+    "end": 446.88,
+    "lines": [
+      [
+        {
+          "text": "English",
+          "start": 443.78,
+          "end": 444.3,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "for",
+          "start": 444.3,
+          "end": 444.56,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "college",
+          "start": 444.56,
+          "end": 445.04,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "and",
+          "start": 445.04,
+          "end": 445.4,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "classroom",
+          "start": 445.4,
+          "end": 445.94,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "conversations.",
+          "start": 445.94,
+          "end": 446.88,
+          "lineIndex": 1,
+          "wordIndex": 2
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-206",
+    "start": 447.48,
+    "end": 450.26,
+    "lines": [
+      [
+        {
+          "text": "Like,",
+          "start": 447.48,
+          "end": 448.2,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ],
+      [
+        {
+          "text": "how",
+          "start": 448.44,
+          "end": 448.8,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "to",
+          "start": 448.8,
+          "end": 448.92,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "ask",
+          "start": 448.92,
+          "end": 449.3,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "a",
+          "start": 449.3,
+          "end": 449.46,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "teacher",
+          "start": 449.46,
+          "end": 449.78,
+          "lineIndex": 1,
+          "wordIndex": 4
+        },
+        {
+          "text": "something?",
+          "start": 449.78,
+          "end": 450.26,
+          "lineIndex": 1,
+          "wordIndex": 5
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-207",
+    "start": 451.08,
+    "end": 451.48,
+    "lines": [
+      [
+        {
+          "text": "Yes.",
+          "start": 451.08,
+          "end": 451.48,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-208",
+    "start": 452.1,
+    "end": 453.22,
+    "lines": [
+      [
+        {
+          "text": "How",
+          "start": 452.1,
+          "end": 452.22,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "to",
+          "start": 452.22,
+          "end": 452.38,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "ask",
+          "start": 452.38,
+          "end": 452.62,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "questions.",
+          "start": 452.62,
+          "end": 453.22,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-209",
+    "start": 453.86,
+    "end": 455.1,
+    "lines": [
+      [
+        {
+          "text": "How",
+          "start": 453.86,
+          "end": 453.98,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "to",
+          "start": 453.98,
+          "end": 454.12,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "talk",
+          "start": 454.12,
+          "end": 454.36,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "to",
+          "start": 454.36,
+          "end": 454.52,
+          "lineIndex": 0,
+          "wordIndex": 3
+        },
+        {
+          "text": "classmates.",
+          "start": 454.52,
+          "end": 455.1,
+          "lineIndex": 0,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-210",
+    "start": 455.72,
+    "end": 457.96,
+    "lines": [
+      [
+        {
+          "text": "And",
+          "start": 455.72,
+          "end": 455.84,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "how",
+          "start": 455.84,
+          "end": 456.0,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "to",
+          "start": 456.0,
+          "end": 456.14,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "speak",
+          "start": 456.14,
+          "end": 456.44,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "naturally",
+          "start": 456.44,
+          "end": 457.0,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "in",
+          "start": 457.0,
+          "end": 457.38,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "class.",
+          "start": 457.38,
+          "end": 457.96,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-211",
+    "start": 458.52,
+    "end": 459.08,
+    "lines": [
+      [
+        {
+          "text": "Good.",
+          "start": 458.52,
+          "end": 459.08,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-212",
+    "start": 459.26,
+    "end": 460.0,
+    "lines": [
+      [
+        {
+          "text": "I",
+          "start": 459.26,
+          "end": 459.34,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "need",
+          "start": 459.34,
+          "end": 459.5,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "that",
+          "start": 459.5,
+          "end": 459.76,
+          "lineIndex": 0,
+          "wordIndex": 2
+        },
+        {
+          "text": "one.",
+          "start": 459.76,
+          "end": 460.0,
+          "lineIndex": 0,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-213",
+    "start": 460.68,
+    "end": 462.88,
+    "lines": [
+      [
+        {
+          "text": "We'll",
+          "start": 460.68,
+          "end": 461.16,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "see",
+          "start": 461.16,
+          "end": 461.36,
+          "lineIndex": 0,
+          "wordIndex": 1
+        },
+        {
+          "text": "you",
+          "start": 461.36,
+          "end": 461.52,
+          "lineIndex": 0,
+          "wordIndex": 2
+        }
+      ],
+      [
+        {
+          "text": "in",
+          "start": 461.52,
+          "end": 461.62,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "episode",
+          "start": 461.62,
+          "end": 461.94,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "Aero",
+          "start": 461.94,
+          "end": 462.38,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "5.",
+          "start": 462.38,
+          "end": 462.88,
+          "lineIndex": 1,
+          "wordIndex": 3
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-214",
+    "start": 463.06,
+    "end": 467.24,
+    "lines": [
+      [
+        {
+          "text": "Until",
+          "start": 463.06,
+          "end": 463.96,
+          "lineIndex": 0,
+          "wordIndex": 0
+        },
+        {
+          "text": "then,",
+          "start": 463.96,
+          "end": 464.44,
+          "lineIndex": 0,
+          "wordIndex": 1
+        }
+      ],
+      [
+        {
+          "text": "keep",
+          "start": 464.68,
+          "end": 465.1,
+          "lineIndex": 1,
+          "wordIndex": 0
+        },
+        {
+          "text": "listening",
+          "start": 465.1,
+          "end": 465.58,
+          "lineIndex": 1,
+          "wordIndex": 1
+        },
+        {
+          "text": "and",
+          "start": 465.58,
+          "end": 466.44,
+          "lineIndex": 1,
+          "wordIndex": 2
+        },
+        {
+          "text": "keep",
+          "start": 466.44,
+          "end": 466.68,
+          "lineIndex": 1,
+          "wordIndex": 3
+        },
+        {
+          "text": "speaking.",
+          "start": 466.68,
+          "end": 467.24,
+          "lineIndex": 1,
+          "wordIndex": 4
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-215",
+    "start": 467.9,
+    "end": 468.44,
+    "lines": [
+      [
+        {
+          "text": "Bye.",
+          "start": 467.9,
+          "end": 468.44,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": "chunk-216",
+    "start": 468.96,
+    "end": 469.74,
+    "lines": [
+      [
+        {
+          "text": "Bye.",
+          "start": 468.96,
+          "end": 469.74,
+          "lineIndex": 0,
+          "wordIndex": 0
+        }
+      ]
+    ]
+  }
+]

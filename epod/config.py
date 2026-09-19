@@ -64,6 +64,13 @@ class ProjectConfig:
     viz_color: str = "0xFFD700"  # gold, to match the karaoke captions
     viz_style: str = "wave"  # wave (pulsating voice wave line) | bars (EQ frequency bars)
     viz_position: str = "bottom"  # bottom (bottom of screen) | center (lower-center gap)
+    viz_width_ratio: float = 0.50  # 50% width (~960px) fits cleanly between desks
+    viz_height: int = 95
+    viz_offset_bottom: int = 40
+    # Multi-speaker / ElevenLabs dialogue
+    tts_provider: str = "gemini"  # gemini | elevenlabs
+    speech_speed: float = 0.85
+    dialogue_voices: dict = field(default_factory=dict)
     # Extra fields ignored but tolerated
     extra: dict = field(default_factory=dict)
 
@@ -99,16 +106,18 @@ def load_config(path: Path | str) -> ProjectConfig:
         "cover_prompt", "resolution", "fps", "default_motion", "max_zoom",
         "target_seconds_per_image", "music", "music_gain_db", "caption_engine",
         "whisper_model", "visualizer", "viz_color", "viz_style", "viz_position",
+        "viz_width_ratio", "viz_height", "viz_offset_bottom",
+        "tts_provider", "speech_speed", "dialogue_voices",
     }
     extra = {k: v for k, v in raw.items() if k not in known}
     kwargs = {k: v for k, v in raw.items() if k in known}
     cfg = ProjectConfig(extra=extra, **kwargs)
 
     _coerce_motion(cfg.default_motion)
-    if cfg.caption_engine not in {"karaoke", "whisper", "segment", "none"}:
+    if cfg.caption_engine not in {"karaoke", "whisper", "segment", "none", "remotion"}:
         raise ConfigError(
             f"caption_engine {cfg.caption_engine!r} invalid; "
-            "expected karaoke|whisper|segment|none"
+            "expected karaoke|whisper|segment|none|remotion"
         )
     if cfg.level not in {"beginner", "intermediate", "advanced"}:
         raise ConfigError(

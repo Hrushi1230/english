@@ -18,11 +18,18 @@ re-running after a failure continues from where it left off.
 from __future__ import annotations
 
 import json
+import os
 import shutil
 from dataclasses import dataclass
 from pathlib import Path
 
-from . import captions, cover, ffmpeg, gemini, script_parser
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
+from . import captions, cover, elevenlabs, ffmpeg, gemini, script_parser
 from .config import ProjectConfig
 from .paths import ProjectPaths
 
@@ -107,6 +114,33 @@ def synthesize_all(
             per_seg = round(total / len(segments), 4)
             return {seg.id: per_seg for seg in segments}
 
+        # Check for structured dialogue / audio blocks in script.md
+        blocks = (
+            script_parser.load_audio_blocks(paths.script_md)
+            if paths.script_md.exists()
+            else []
+        )
+        if blocks:
+            audio_dir = paths.audio
+            missing = [b for b in blocks if not (audio_dir / b.file_name).exists()]
+            if missing and cfg.tts_provider == "elevenlabs":
+                api_key = os.environ.get("ELEVENLABS_API_KEY", "")
+                if not api_key:
+                    raise RuntimeError("ELEVENLABS_API_KEY not set in environment or .env")
+                elevenlabs.synthesize_dialogue_blocks(
+                    blocks,
+                    api_key=api_key,
+                    audio_dir=audio_dir,
+                    voice_map=cfg.dialogue_voices,
+                    speed=cfg.speech_speed,
+                )
+
+            # Stitch all available blocks with pauses
+            elevenlabs.stitch_audio_blocks(blocks, audio_dir=audio_dir, out_wav=narration_wav)
+            total = ffmpeg.ffprobe_duration(narration_wav)
+            per_seg = round(total / len(segments), 4)
+            return {seg.id: per_seg for seg in segments}
+
         full_text = "\n".join(seg.text for seg in segments)
         chunks = chunk_text(full_text, max_length=1500)
         
@@ -168,6 +202,15 @@ def build_captions(
     narration_wav: Path,
 ) -> Path | None:
     """Generate the SRT captions file for the episode."""
+    if cfg.caption_engine == "none":
+        return None
+    if cfg.caption_engine == "karaoke":
+        ass_path = paths.captions_srt.with_suffix(".ass")
+        if ass_path.exists() and ass_path.stat().st_size > 100:
+            return ass_path
+    elif paths.captions_srt.exists() and paths.captions_srt.stat().st_size > 100:
+        return paths.captions_srt
+
     return captions.generate(
         cfg.caption_engine,
         segments=segments,
@@ -207,6 +250,9 @@ def _burn_cmd(
     viz_color: str = "0xFFD700",
     viz_style: str = "wave",
     viz_position: str = "bottom",
+    viz_width_ratio: float = 0.50,
+    viz_height: int = 95,
+    viz_offset_bottom: int = 40,
 ) -> list[str]:
     """Build the final mux+burn ffmpeg command (pure).
 
@@ -236,10 +282,10 @@ def _burn_cmd(
     fc: list[str] = []
     if visualizer:
         if viz_position == "bottom":
-            bar_w = int(iw * 0.60)
-            bar_h = 110
+            bar_w = int(iw * viz_width_ratio)
+            bar_h = viz_height
             bx = (iw - bar_w) // 2
-            by = ih - bar_h - 45  # 45px padding from bottom margin
+            by = ih - bar_h - viz_offset_bottom  # cleanly positioned between desks
         else:  # center
             bar_w = int(iw * 0.54)
             bar_h = 240
@@ -336,6 +382,9 @@ def assemble(paths: ProjectPaths, cfg: ProjectConfig, *, force: bool = False) ->
         viz_color=cfg.viz_color,
         viz_style=getattr(cfg, "viz_style", "wave"),
         viz_position=getattr(cfg, "viz_position", "bottom"),
+        viz_width_ratio=getattr(cfg, "viz_width_ratio", 0.50),
+        viz_height=getattr(cfg, "viz_height", 95),
+        viz_offset_bottom=getattr(cfg, "viz_offset_bottom", 40),
     )
     ffmpeg.run(cmd)
 

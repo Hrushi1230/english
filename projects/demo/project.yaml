@@ -1,9 +1,0 @@
-title: epod demo
-voice: Kore
-caption_engine: segment
-default_motion: still
-max_zoom: 1.12
-visualizer: true
-viz_color: "0xFFD700"
-viz_style: wave
-viz_position: bottom

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<defs>
+  <linearGradient id="m" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5E5A55"/>
+    <stop offset="1" stop-color="#8B857E"/>
+  </linearGradient>
+</defs>
+<path d="M92 710
+C204 686 286 620 356 520
+L500 272
+L650 520
+C720 620 798 683 908 710
+Z" fill="url(#m)"/>
+<path d="M412 424L500 272L588 424
+L553 404L523 454L496 421L468 455L443 406Z"
+fill="#FFF8EE"/>
+<g fill="none" stroke="#AAA49D" stroke-linecap="round">
+  <path d="M168 770h235" stroke-width="22" opacity=".65"/>
+  <path d="M600 770h231" stroke-width="22" opacity=".65"/>
+  <path d="M269 824h466" stroke-width="14" opacity=".43"/>
+  <path d="M375 868h250" stroke-width="10" opacity=".28"/>
+</g>
+</svg>

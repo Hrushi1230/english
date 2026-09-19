@@ -1,0 +1,27 @@
+title: "How to Start a Conversation With Someone You Don’t Know"
+level: beginner
+
+# --- Audio & Speech Configuration ---
+tts_provider: elevenlabs
+speech_speed: 0.80
+dialogue_voices:
+  aanya: "EXAVITQu4vr4xnSDxMaL"  # Sarah (Warm, calm, clear female voice)
+  arjun: "nPczCjzI2devNBz1zQrb"  # Brian (Deep, friendly, comforting male voice)
+
+# --- Visual Layout on engpod.png ---
+default_motion: still
+resolution: 1920x1080
+fps: 30
+
+# --- Captions ---
+caption_engine: karaoke           # Warm gold word-by-word karaoke in middle wall
+whisper_model: base
+
+# --- Bottom Audio Waveform ---
+visualizer: true                  # Audio-reactive wave
+viz_color: "0xFFD700"             # Warm gold matching engpod.png amber lantern
+viz_style: wave                   # Smooth pulsating voice waveform
+viz_position: bottom              # Centered neatly between the two wooden desks
+viz_width_ratio: 0.50             # ~960px width
+viz_height: 95                    # 95px height
+viz_offset_bottom: 40             # 40px padding from bottom edge

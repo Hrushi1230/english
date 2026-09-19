@@ -41,6 +41,30 @@ def cover_cmd(
     (resolved against *index*) or a concrete preset. Returns the argument list only.
     """
     resolved = motion.resolve_motion(motion_name, index)
+    if resolved == "still":
+        w, h = size.split("x")
+        vf = f"scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2"
+        return [
+            "ffmpeg",
+            "-y",
+            "-loop",
+            "1",
+            "-framerate",
+            str(fps),
+            "-i",
+            str(image),
+            "-vf",
+            vf,
+            "-t",
+            f"{duration_s:.4f}",
+            "-c:v",
+            "libx264",
+            "-pix_fmt",
+            "yuv420p",
+            "-an",
+            str(out),
+        ]
+
     n = frame_count(duration_s, fps)
     z, x, y = motion.zoompan_expr(resolved, n, max_zoom)
 

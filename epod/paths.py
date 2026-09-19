@@ -41,8 +41,12 @@ class ProjectPaths:
 
     @classmethod
     def for_slug(cls, slug: str, base: Path | str | None = None) -> ProjectPaths:
-        base_dir = Path(base) if base is not None else projects_dir()
-        return cls(slug=slug, root=base_dir / slug)
+        if base is not None:
+            return cls(slug=slug, root=Path(base) / slug)
+        p_single = Path("project") / slug
+        if p_single.exists():
+            return cls(slug=slug, root=p_single)
+        return cls(slug=slug, root=projects_dir() / slug)
 
     # --- top-level files ---
     @property
